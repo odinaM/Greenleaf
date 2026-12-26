@@ -7,8 +7,8 @@ export default function CartModal({ isOpen, onClose }) {
 
   // Контакты продавца (замени на реальные)
   const SELLER_PHONE = "+7 (900) 000-00-00";
-  const WHATSAPP_NUMBER = "79000000000"; // только цифры, начиная с 7
-  const TELEGRAM_USERNAME = "username_prodavca"; // без символа @
+  const WHATSAPP_NUMBER = "79966922500"; // только цифры, начиная с 7
+  const TELEGRAM_USERNAME = "mel1eq"; // без символа @
 
   // Формируем текст заказа для мессенджеров
   const buildOrderText = () => {
