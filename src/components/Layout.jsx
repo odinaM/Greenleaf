@@ -1,6 +1,12 @@
+import { useState } from "react";
 import { Link, Outlet } from "react-router-dom";
+import { useCart } from "../context/CartContext";
+import CartModal from "./CartModal";
 
 export default function Layout() {
+  const [isCartOpen, setIsCartOpen] = useState(false);
+  const { totalCount } = useCart();
+
   return (
     <>
       <header>
@@ -11,6 +17,13 @@ export default function Layout() {
           <div className="nav-links">
             <a href="/#about">О компании</a>
             <a href="/#brands">Бренды</a>
+            <button
+              type="button"
+              className="header-cart-btn"
+              onClick={() => setIsCartOpen(true)}
+            >
+              Корзина ({totalCount})
+            </button>
           </div>
         </nav>
       </header>
@@ -22,9 +35,21 @@ export default function Layout() {
       <footer>
         <div className="logo">GreenLeaf</div>
         <div>
-          © 2024 GreenLeaf. Косметика и товары для дома с заботой о вас.
+          © 2026 GreenLeaf. Косметика и товары для дома с заботой о вас.
+        </div>
+        <div className="footer-contacts">
+          Для заказа пишите: <a href="tel:+79000000000">+7 (900) 000-00-00</a> ·{" "}
+          <a href="https://t.me" target="_blank" rel="noreferrer">
+            Telegram
+          </a>{" "}
+          ·{" "}
+          <a href="https://wa.me" target="_blank" rel="noreferrer">
+            WhatsApp
+          </a>
         </div>
       </footer>
+
+      <CartModal isOpen={isCartOpen} onClose={() => setIsCartOpen(false)} />
     </>
   );
 }
