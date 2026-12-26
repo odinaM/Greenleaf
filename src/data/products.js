@@ -26,7 +26,11 @@ export const BRANDS = [
     desc: "Уходовая косметика премиум-класса по доступной цене.",
     image: "/assets/brands/sealuxe.jpg",
   },
+  {
+    name: "PinkPoint",
+    desc: "Уходовая косметика премиум-класса по доступной цене.",
+    image: "/assets/brands/sealuxe.jpg",
+  },
 ];
 
 export const PRODUCTS = productsData;
-
