@@ -31,6 +31,21 @@ export const BRANDS = [
     desc: "Уходовая косметика премиум-класса по доступной цене.",
     image: "/assets/brands/sealuxe.jpg",
   },
+  {
+    name: "KARDLI",
+    desc: "Уходовая косметика премиум-класса по доступной цене.",
+    image: "/assets/brands/sealuxe.jpg",
+  },
+  {
+    name: "MoonFlore",
+    desc: "Уходовая косметика премиум-класса по доступной цене.",
+    image: "/assets/brands/sealuxe.jpg",
+  },
+  {
+    name: "YIBEILE",
+    desc: "Уходовая косметика премиум-класса по доступной цене.",
+    image: "/assets/brands/sealuxe.jpg",
+  },
 ];
 
 export const PRODUCTS = productsData;
