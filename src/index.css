@@ -627,7 +627,14 @@ footer .logo {
 @media (max-width: 860px) {
     .hero {
         grid-template-columns: 1fr;
-        padding-top: 40px;
+        padding-top: 32px;
+    }
+
+    /* Отключаем картинку на главном экране на телефонах и планшетах */
+    .hero img,
+    .hero-visual,
+    .hero-img {
+        display: none;
     }
 
     .nav-links a {
@@ -636,32 +643,49 @@ footer .logo {
 }
 
 @media (max-width: 520px) {
+
+    .brands-grid,
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
     .products {
         grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
+        gap: 10px;
     }
 
     .product-card {
-        padding: 12px;
+        padding: 10px;
+        min-width: 0;
+        /* Не даёт карточке растягивать сетку шире экрана */
     }
 
     .product-img {
-        height: 150px;
+        height: 140px;
     }
 
     .product-body h3 {
-        font-size: 0.88rem;
+        font-size: 0.85rem;
     }
 
     .product-body .desc {
         display: none;
     }
 
+    .price-label {
+        font-size: 0.72rem;
+    }
+
     .price.partner {
-        font-size: 0.95rem;
+        font-size: 0.9rem;
     }
 
     .price.retail {
+        font-size: 0.8rem;
+    }
+
+    .add-to-cart-btn {
+        padding: 9px 10px;
         font-size: 0.85rem;
     }
 }
