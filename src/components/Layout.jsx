@@ -61,7 +61,11 @@ export default function Layout() {
         </div>
         <div className="footer-contacts">
           Для заказа пишите: <a href="tel:+79507226462">+7 (950) 722-64-62</a> ·{" "}
-          <a href="https://wa.me" target="_blank" rel="noreferrer">
+          <a
+            href="whatsapp://send?phone=79507226462"
+            target="_blank"
+            rel="noreferrer"
+          >
             WhatsApp
           </a>
         </div>
