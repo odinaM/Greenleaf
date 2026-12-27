@@ -7,9 +7,8 @@ export default function CartModal({ isOpen, onClose }) {
 
   if (!isOpen) return null;
 
-  const SELLER_PHONE = "+7 (900) 000-00-00";
-  const WHATSAPP_NUMBER = "79966922500";
-  const TELEGRAM_USERNAME = "mel1eq";
+  const SELLER_PHONE = "+7 (950) 722-64-62";
+  const WHATSAPP_NUMBER = "79507226462";
 
   // текст заказа
   const buildOrderText = () => {
@@ -28,7 +27,6 @@ export default function CartModal({ isOpen, onClose }) {
   const orderText = buildOrderText();
   const encodedText = encodeURIComponent(orderText);
 
-  const telegramAppUrl = `tg://resolve?domain=${TELEGRAM_USERNAME}&text=${encodedText}`;
   const whatsappAppUrl = `whatsapp://send?phone=${WHATSAPP_NUMBER}&text=${encodedText}`;
 
   const handleCopyOrder = async () => {
@@ -108,10 +106,6 @@ export default function CartModal({ isOpen, onClose }) {
                     ? "✓ Список товаров скопирован!"
                     : "Скопировать текст заказа"}
                 </button>
-
-                <a href={telegramAppUrl} className="btn-tg">
-                  Открыть чат в Telegram (@{TELEGRAM_USERNAME})
-                </a>
 
                 <a href={whatsappAppUrl} className="btn-wa">
                   Открыть чат в WhatsApp

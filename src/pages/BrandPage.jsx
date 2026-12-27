@@ -13,9 +13,10 @@ export default function BrandPage() {
   return (
     <section>
       <div className="section-head">
-        <Link to="/#brands" className="back-link">
+        <Link to="/" className="back-link">
           ← Все бренды
         </Link>
+
         <h2>{brandInfo?.name || brand}</h2>
         <p>{brandInfo?.desc || `Товары бренда ${brand}`}</p>
       </div>

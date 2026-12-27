@@ -15,8 +15,30 @@ export default function Layout() {
             GreenLeaf
           </Link>
           <div className="nav-links">
-            <a href="/#about">О компании</a>
-            <a href="/#brands">Бренды</a>
+            <Link
+              to="/"
+              onClick={() => {
+                setTimeout(() => {
+                  document
+                    .getElementById("about")
+                    ?.scrollIntoView({ behavior: "smooth" });
+                }, 100);
+              }}
+            >
+              О компании
+            </Link>
+            <Link
+              to="/"
+              onClick={() => {
+                setTimeout(() => {
+                  document
+                    .getElementById("brands")
+                    ?.scrollIntoView({ behavior: "smooth" });
+                }, 100);
+              }}
+            >
+              Бренды
+            </Link>
             <button
               type="button"
               className="header-cart-btn"
@@ -38,11 +60,7 @@ export default function Layout() {
           © 2026 GreenLeaf. Косметика и товары для дома с заботой о вас.
         </div>
         <div className="footer-contacts">
-          Для заказа пишите: <a href="tel:+79000000000">+7 (900) 000-00-00</a> ·{" "}
-          <a href="https://t.me" target="_blank" rel="noreferrer">
-            Telegram
-          </a>{" "}
-          ·{" "}
+          Для заказа пишите: <a href="tel:+79507226462">+7 (950) 722-64-62</a> ·{" "}
           <a href="https://wa.me" target="_blank" rel="noreferrer">
             WhatsApp
           </a>
