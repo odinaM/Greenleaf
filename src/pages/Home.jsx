@@ -14,9 +14,17 @@ export default function Home() {
             Экологичная продукция, проверенные бренды и уход, которому можно
             доверять.
           </p>
-          <a href="#brands" className="btn btn-primary">
-            Смотреть бренды →
-          </a>
+          <button
+            type="button"
+            className="btn btn-primary"
+            onClick={() =>
+              document
+                .getElementById("brands")
+                ?.scrollIntoView({ behavior: "smooth" })
+            }
+          >
+            Смотреть бренды
+          </button>
           <div className="hero-badges">
             <div className="badge"> Экологичная продукция</div>
             <div className="badge"> Международные бренды</div>
