@@ -12,7 +12,7 @@ export function CartProvider({ children }) {
     localStorage.setItem("greenleaf_cart", JSON.stringify(cart));
   }, [cart]);
 
-  // Добавить товар в корзину
+  // товар в корзину
   const addToCart = (product) => {
     setCart((prev) => {
       const existing = prev.find((item) => item.id === product.id);
@@ -25,7 +25,7 @@ export function CartProvider({ children }) {
     });
   };
 
-  // Изменить количество (+1 / -1)
+  // количество 
   const updateQty = (id, delta) => {
     setCart((prev) =>
       prev

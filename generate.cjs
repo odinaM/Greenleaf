@@ -2,7 +2,6 @@ const fs = require("fs");
 const path = require("path");
 
 const productsDir = path.join(__dirname, "public/products");
-// Сохраняем прямо в папку src/data/
 const outputFile = path.join(__dirname, "src/data/products.json");
 
 const products = [];

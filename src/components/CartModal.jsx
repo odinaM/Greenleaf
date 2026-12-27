@@ -1,16 +1,17 @@
+import { useState } from "react";
 import { useCart } from "../context/CartContext";
 
 export default function CartModal({ isOpen, onClose }) {
   const { cart, updateQty, clearCart, totalRetail, totalPartner } = useCart();
+  const [copied, setCopied] = useState(false);
 
   if (!isOpen) return null;
 
-  // Контакты продавца (замени на реальные)
   const SELLER_PHONE = "+7 (900) 000-00-00";
-  const WHATSAPP_NUMBER = "79966922500"; // только цифры, начиная с 7
-  const TELEGRAM_USERNAME = "mel1eq"; // без символа @
+  const WHATSAPP_NUMBER = "79966922500";
+  const TELEGRAM_USERNAME = "mel1eq";
 
-  // Формируем текст заказа для мессенджеров
+  // текст заказа
   const buildOrderText = () => {
     const lines = cart.map(
       (item, idx) =>
@@ -24,16 +25,30 @@ export default function CartModal({ isOpen, onClose }) {
     );
   };
 
-  const encodedText = encodeURIComponent(buildOrderText());
-  const whatsappUrl = `https://wa.me{WHATSAPP_NUMBER}?text=${encodedText}`;
-  const telegramUrl = `https://t.me{TELEGRAM_USERNAME}?text=${encodedText}`;
+  const orderText = buildOrderText();
+  const encodedText = encodeURIComponent(orderText);
+
+  const telegramAppUrl = `tg://resolve?domain=${TELEGRAM_USERNAME}&text=${encodedText}`;
+  const whatsappAppUrl = `whatsapp://send?phone=${WHATSAPP_NUMBER}&text=${encodedText}`;
+
+  const handleCopyOrder = async () => {
+    try {
+      await navigator.clipboard.writeText(orderText);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 3000);
+    } catch {
+      alert("Не удалось скопировать автоматически. Выделите текст вручную.");
+    }
+  };
 
   return (
     <div className="cart-overlay" onClick={onClose}>
       <div className="cart-modal" onClick={(e) => e.stopPropagation()}>
         <div className="cart-header">
           <h2>Ваша корзина</h2>
-          <button onClick={onClose}>✕</button>
+          <button type="button" onClick={onClose}>
+            ✕
+          </button>
         </div>
 
         {cart.length === 0 ? (
@@ -49,9 +64,16 @@ export default function CartModal({ isOpen, onClose }) {
                     <p>{item.retailPrice} ₽ / шт.</p>
                   </div>
                   <div className="qty-controls">
-                    <button onClick={() => updateQty(item.id, -1)}>−</button>
+                    <button
+                      type="button"
+                      onClick={() => updateQty(item.id, -1)}
+                    >
+                      −
+                    </button>
                     <span>{item.qty}</span>
-                    <button onClick={() => updateQty(item.id, 1)}>+</button>
+                    <button type="button" onClick={() => updateQty(item.id, 1)}>
+                      +
+                    </button>
                   </div>
                 </div>
               ))}
@@ -69,34 +91,35 @@ export default function CartModal({ isOpen, onClose }) {
             {/* Блок связи с продавцом */}
             <div className="seller-contacts">
               <p className="seller-note">
-                Для оформления заказа свяжитесь с продавцом по телефону{" "}
+                Для заказа позвоните по номеру{" "}
                 <a href={`tel:${SELLER_PHONE.replace(/[^+\d]/g, "")}`}>
                   {SELLER_PHONE}
                 </a>{" "}
-                или отправьте собранную корзину в мессенджер:
+                или отправьте список товаров в мессенджер:
               </p>
 
               <div className="messenger-buttons">
-                <a
-                  href={telegramUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn-tg"
+                <button
+                  type="button"
+                  onClick={handleCopyOrder}
+                  className="add-to-cart-btn"
                 >
-                  Отправить заказ в Telegram
+                  {copied
+                    ? "✓ Список товаров скопирован!"
+                    : "Скопировать текст заказа"}
+                </button>
+
+                <a href={telegramAppUrl} className="btn-tg">
+                  Открыть чат в Telegram (@{TELEGRAM_USERNAME})
                 </a>
-                <a
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn-wa"
-                >
-                  Отправить заказ в WhatsApp
+
+                <a href={whatsappAppUrl} className="btn-wa">
+                  Открыть чат в WhatsApp
                 </a>
               </div>
             </div>
 
-            <button className="btn-clear" onClick={clearCart}>
+            <button type="button" className="btn-clear" onClick={clearCart}>
               Очистить корзину
             </button>
           </>

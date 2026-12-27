@@ -29,17 +29,10 @@ export default function BrandPage() {
 
             return (
               <div key={p.id} className="product-card">
-                {/* Картинка товара */}
                 <img src={p.image} alt={p.name} className="product-img" />
-
                 <div className="product-body">
-                  {/* Бренд */}
                   <div className="product-brand">{p.brand}</div>
-
-                  {/* Название */}
                   <h3>{p.name}</h3>
-
-                  {/* Описание */}
                   <div className="desc">{p.desc}</div>
 
                   {/* Цены и кнопка корзины */}
