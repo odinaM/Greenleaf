@@ -688,4 +688,15 @@ footer .logo {
         padding: 9px 10px;
         font-size: 0.85rem;
     }
+
+    .product-card .qty-controls button {
+        display: none;
+    }
+
+    .product-card .qty-controls {
+        justify-content: center;
+        padding: 9px 10px;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
 }
