@@ -6,7 +6,7 @@
     "desc": "Комплекс витаминов B1, B2, B6, B12 и фолиевой кислоты для поддержки нервной системы, энергии и обмена веществ (90 шт).",
     "partnerPrice": 413,
     "retailPrice": 826,
-    "image": "/products/Nilrich/nilrich.avif"
+    "image": "products/Nilrich/nilrich.avif"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "desc": "Комплекс с маслом семян расторопши, экстрактом артишока и пробиотиками для защиты печени и комфортного пищеварения (60 шт).",
     "partnerPrice": 1705,
     "retailPrice": 3410,
-    "image": "/products/Nilrich/nilrich2.avif"
+    "image": "products/Nilrich/nilrich2.avif"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "desc": "Напиток с пептидами рыбного коллагена и витамином С для упругости, увлажнения и сияния кожи (500 мл).",
     "partnerPrice": 483,
     "retailPrice": 966,
-    "image": "/products/Nilrich/nilrich3.avif"
+    "image": "products/Nilrich/nilrich3.avif"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "desc": "Питательный молочный напиток с пребиотиками и лактоферрином для укрепления иммунитета и микрофлоры кишечника (500 г).",
     "partnerPrice": 3519,
     "retailPrice": 7038,
-    "image": "/products/Nilrich/nilrich4.avif"
+    "image": "products/Nilrich/nilrich4.avif"
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "desc": "Функциональный напиток в бутылочках с трипептидами коллагена и гиалуроновой кислотой для молодости кожи (10 шт × 50 мл).",
     "partnerPrice": 1760,
     "retailPrice": 3520,
-    "image": "/products/Nilrich/nilrich5.avif"
+    "image": "products/Nilrich/nilrich5.avif"
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@
     "desc": "Пробиотический комплекс с экстрактом семян китайского финика для баланса микрофлоры и спокойного сна.",
     "partnerPrice": 2200,
     "retailPrice": 4400,
-    "image": "/products/Nilrich/nilrich6.avif"
+    "image": "products/Nilrich/nilrich6.avif"
   },
   {
     "id": 7,
@@ -60,7 +60,7 @@
     "desc": "Растительный комплекс с алоэ, семенами кассии и ядрами персика для мягкого очищения и комфорта ЖКТ (60 капсул).",
     "partnerPrice": 1078,
     "retailPrice": 2156,
-    "image": "/products/Nilrich/nilrich7.avif"
+    "image": "products/Nilrich/nilrich7.avif"
   },
   {
     "id": 8,
@@ -69,7 +69,7 @@
     "desc": "Жевательные таблетки с витамином С для ежедневной антиоксидантной защиты и поддержки иммунитета (90 шт).",
     "partnerPrice": 413,
     "retailPrice": 826,
-    "image": "/products/Nilrich/nilrich8.avif"
+    "image": "products/Nilrich/nilrich8.avif"
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "desc": "Ароматный травяной чай с листьями лотоса, семенами кассии и хризантемой для ощущения лёгкости и контроля веса (30 пакетиков).",
     "partnerPrice": 494,
     "retailPrice": 988,
-    "image": "/products/Nilrich/nilrich9.avif"
+    "image": "products/Nilrich/nilrich9.avif"
   },
   {
     "id": 10,
@@ -87,7 +87,7 @@
     "desc": "Натуральный фиточай с кукурузными рыльцами, гречихой и корнем лопуха для выведения лишней жидкости и поддержки обмена веществ (30 пакетиков).",
     "partnerPrice": 506,
     "retailPrice": 1012,
-    "image": "/products/Nilrich/nilrich10.png"
+    "image": "products/Nilrich/nilrich10.png"
   },
   {
     "id": 11,
@@ -96,7 +96,7 @@
     "desc": "Комплексный травяной сбор в пакетиках для мягкого очищения организма и поддержания стройности фигуры.",
     "partnerPrice": 993,
     "retailPrice": 1986,
-    "image": "/products/Nilrich/nilrich11.jpg"
+    "image": "products/Nilrich/nilrich11.jpg"
   },
   {
     "id": 12,
@@ -105,7 +105,7 @@
     "desc": "Природный антиоксидант для защиты клеток от старения, здоровья кожи, волос и гормонального баланса.",
     "partnerPrice": 1150,
     "retailPrice": 2300,
-    "image": "/products/Nilrich/nilrich12.avif"
+    "image": "products/Nilrich/nilrich12.avif"
   },
   {
     "id": 13,
@@ -114,7 +114,7 @@
     "desc": "Источник Омега-3 (EPA и DHA), фосфолипидов и астаксантина для здоровья сердца, сосудов, мозга и суставов (72 капсулы).",
     "partnerPrice": 2189,
     "retailPrice": 4378,
-    "image": "/products/Nilrich/nilrich13.avif"
+    "image": "products/Nilrich/nilrich13.avif"
   },
   {
     "id": 14,
@@ -123,7 +123,7 @@
     "desc": "Порошковый комплекс в саше с костным коллагеном и легкоусвояемым кальцием для укрепления костей, зубов и суставов (150 г).",
     "partnerPrice": 1100,
     "retailPrice": 2200,
-    "image": "/products/Nilrich/nilrich14.png"
+    "image": "products/Nilrich/nilrich14.png"
   },
   {
     "id": 15,
@@ -132,7 +132,7 @@
     "desc": "Жевательные таблетки с экстрактом белой фасоли и L-арабинозой для блокировки усвоения лишних углеводов и контроля аппетита (60 шт).",
     "partnerPrice": 1485,
     "retailPrice": 2970,
-    "image": "/products/Nilrich/nilrich15.png"
+    "image": "products/Nilrich/nilrich15.png"
   },
   {
     "id": 16,
@@ -141,7 +141,7 @@
     "desc": "Антиоксидантный комплекс для поддержки сердечной мышцы, сосудов, клеточной энергии и снижения утомляемости (60 капсул).",
     "partnerPrice": 1045,
     "retailPrice": 2090,
-    "image": "/products/Nilrich/nilrich16.png"
+    "image": "products/Nilrich/nilrich16.png"
   },
   {
     "id": 17,
@@ -150,7 +150,7 @@
     "desc": "Жидкий минеральный комплекс в стиках для укрепления костной ткани, иммунитета и восполнения энергии (300 мл).",
     "partnerPrice": 1098,
     "retailPrice": 2196,
-    "image": "/products/Nilrich/nilrich17.avif"
+    "image": "products/Nilrich/nilrich17.avif"
   },
   {
     "id": 18,
@@ -159,7 +159,7 @@
     "desc": "Натуральный согревающий напиток в прессованных кубиках для укрепления иммунитета и тонуса в прохладную погоду (210 г).",
     "partnerPrice": 286,
     "retailPrice": 572,
-    "image": "/products/Nilrich/nilrich18.webp"
+    "image": "products/Nilrich/nilrich18.webp"
   },
   {
     "id": 19,
@@ -168,7 +168,7 @@
     "desc": "Кремовая маска с экстрактом цветков камелии и 4D-гиалуроновой кислотой для глубокого увлажнения, питания и сияния кожи (100 г).",
     "partnerPrice": 722,
     "retailPrice": 1444,
-    "image": "/products/SEALUXE/sealuxe.jpg"
+    "image": "products/SEALUXE/sealuxe.jpg"
   },
   {
     "id": 20,
@@ -177,7 +177,7 @@
     "desc": "Маска для глубокого очищения пор, удаления чёрных точек и матирования жирной и комбинированной кожи (100 г).",
     "partnerPrice": 580,
     "retailPrice": 1160,
-    "image": "/products/SEALUXE/sealuxe2.jpg"
+    "image": "products/SEALUXE/sealuxe2.jpg"
   },
   {
     "id": 21,
@@ -186,7 +186,7 @@
     "desc": "Питательный крем с конским жиром, гиалуроновой кислотой и маслом авокадо для смягчения сухой и обезвоженной кожи (100 г).",
     "partnerPrice": 495,
     "retailPrice": 990,
-    "image": "/products/SEALUXE/sealuxe3.jpg"
+    "image": "products/SEALUXE/sealuxe3.jpg"
   },
   {
     "id": 22,
@@ -195,7 +195,7 @@
     "desc": "Деликатный пилинг-гель на основе морской воды и календулы для мягкого отшелушивания и выравнивания тона лица (120 г).",
     "partnerPrice": 438,
     "retailPrice": 876,
-    "image": "/products/SEALUXE/sealuxe4.png"
+    "image": "products/SEALUXE/sealuxe4.png"
   },
   {
     "id": 23,
@@ -204,7 +204,7 @@
     "desc": "Освежающий тоник для восстановления pH-баланса, глубокого увлажнения и подготовки кожи к нанесению сыворотки и крема.",
     "partnerPrice": 690,
     "retailPrice": 1380,
-    "image": "/products/SEALUXE/sealuxe5.avif"
+    "image": "products/SEALUXE/sealuxe5.avif"
   },
   {
     "id": 24,
@@ -213,7 +213,7 @@
     "desc": "Мягкий гель для ежедневного умывания с экстрактом цветов календулы для бережного очищения без сухости и стянутости (120 г).",
     "partnerPrice": 450,
     "retailPrice": 900,
-    "image": "/products/SEALUXE/sealuxe6.avif"
+    "image": "products/SEALUXE/sealuxe6.avif"
   },
   {
     "id": 25,
@@ -222,7 +222,7 @@
     "desc": "Лёгкое молочко-эмульсия для интенсивного увлажнения, смягчения и поддержания защитного барьера кожи (100 мл).",
     "partnerPrice": 780,
     "retailPrice": 1560,
-    "image": "/products/SEALUXE/sealuxe7.avif"
+    "image": "products/SEALUXE/sealuxe7.avif"
   },
   {
     "id": 26,
@@ -231,7 +231,7 @@
     "desc": "Антивозрастная маска с экстрактом чёрной икры и пептидами для восстановления упругости и разглаживания морщин во время сна.",
     "partnerPrice": 1150,
     "retailPrice": 2300,
-    "image": "/products/SEALUXE/sealuxe8.avif"
+    "image": "products/SEALUXE/sealuxe8.avif"
   },
   {
     "id": 27,
@@ -240,7 +240,7 @@
     "desc": "Тональный кушон со сменным блоком для ровного, естественного покрытия, маскировки несовершенств и увлажнения кожи.",
     "partnerPrice": 1290,
     "retailPrice": 2580,
-    "image": "/products/SEALUXE/sealuxe9.avif"
+    "image": "products/SEALUXE/sealuxe9.avif"
   },
   {
     "id": 28,
@@ -249,7 +249,7 @@
     "desc": "Экспресс-уход с гиалуроновой кислотой и растительными экстрактами для мгновенного увлажнения и свежести кожи.",
     "partnerPrice": 650,
     "retailPrice": 1300,
-    "image": "/products/SEALUXE/sealuxe10.avif"
+    "image": "products/SEALUXE/sealuxe10.avif"
   },
   {
     "id": 29,
@@ -258,7 +258,7 @@
     "desc": "Мелкодисперсная вуаль-пудра с пуховкой для фиксации макияжа, контроля жирного блеска и эффекта бархатистой кожи.",
     "partnerPrice": 890,
     "retailPrice": 1780,
-    "image": "/products/SEALUXE/sealuxe11.avif"
+    "image": "products/SEALUXE/sealuxe11.avif"
   },
   {
     "id": 30,
@@ -267,7 +267,7 @@
     "desc": "Концентрированная восстанавливающая эссенция с пептидами и гиалуроновой кислотой для повышения эластичности и тонуса кожи.",
     "partnerPrice": 1350,
     "retailPrice": 2700,
-    "image": "/products/SEALUXE/sealuxe12.avif"
+    "image": "products/SEALUXE/sealuxe12.avif"
   },
   {
     "id": 31,
@@ -276,7 +276,7 @@
     "desc": "Питательный увлажняющий лосьон для глубокого смягчения, защиты от сухости и придания коже здорового сияния.",
     "partnerPrice": 950,
     "retailPrice": 1900,
-    "image": "/products/SEALUXE/sealuxe13.png"
+    "image": "products/SEALUXE/sealuxe13.png"
   },
   {
     "id": 32,
@@ -285,7 +285,7 @@
     "desc": "Интенсивно увлажняющий тонер с экстрактом камелии для выравнивания рельефа кожи и устранения шелушений (120 мл).",
     "partnerPrice": 880,
     "retailPrice": 1760,
-    "image": "/products/SEALUXE/sealuxe14.webp"
+    "image": "products/SEALUXE/sealuxe14.webp"
   },
   {
     "id": 33,
@@ -294,7 +294,7 @@
     "desc": "Нежный питательный крем с цветочными экстрактами для глубокого увлажнения, мягкости и молодости кожи.",
     "partnerPrice": 820,
     "retailPrice": 1640,
-    "image": "/products/SEALUXE/sealuxe15.webp"
+    "image": "products/SEALUXE/sealuxe15.webp"
   },
   {
     "id": 34,
@@ -303,7 +303,7 @@
     "desc": "Премиальный антивозрастной крем с пептидным комплексом для лифтинга, питания и разглаживания возрастных морщин (50 г).",
     "partnerPrice": 1490,
     "retailPrice": 2980,
-    "image": "/products/SEALUXE/sealuxe16.webp"
+    "image": "products/SEALUXE/sealuxe16.webp"
   },
   {
     "id": 35,
@@ -312,7 +312,7 @@
     "desc": "Увлажняющая тональная основа с ухаживающими маслами камелии для ровного тона, естественного финиша и стойкости макияжа (30 мл).",
     "partnerPrice": 1120,
     "retailPrice": 2240,
-    "image": "/products/SEALUXE/sealuxe17.avif"
+    "image": "products/SEALUXE/sealuxe17.avif"
   },
   {
     "id": 36,
@@ -321,7 +321,7 @@
     "desc": "Свежий древесно-цитрусовый мужской аромат с морскими и пряными нотами для бодрости и уверенности на весь день (50 мл).",
     "partnerPrice": 908,
     "retailPrice": 1816,
-    "image": "/products/SEALUXE/sealuxe18.jpg"
+    "image": "products/SEALUXE/sealuxe18.jpg"
   },
   {
     "id": 37,
@@ -330,7 +330,7 @@
     "desc": "Питательный блеск для губ с ухаживающими маслами для придания нежного оттенка, объёма и зеркального сияния.",
     "partnerPrice": 620,
     "retailPrice": 1240,
-    "image": "/products/SEALUXE/sealuxe19.avif"
+    "image": "products/SEALUXE/sealuxe19.avif"
   },
   {
     "id": 38,
@@ -339,7 +339,7 @@
     "desc": "Увлажняющий бальзам-тинт, который подстраивается под естественный pH губ, смягчает кожу и защищает от обветривания (3,5 г).",
     "partnerPrice": 569,
     "retailPrice": 1138,
-    "image": "/products/SEALUXE/sealuxe20.avif"
+    "image": "products/SEALUXE/sealuxe20.avif"
   },
   {
     "id": 39,
@@ -348,7 +348,7 @@
     "desc": "Выравнивающий праймер с дозатором для гладкого нанесения тонального средства, увлажнения и продления стойкости макияжа.",
     "partnerPrice": 790,
     "retailPrice": 1580,
-    "image": "/products/SEALUXE/sealuxe21.webp"
+    "image": "products/SEALUXE/sealuxe21.webp"
   },
   {
     "id": 40,
@@ -357,7 +357,7 @@
     "desc": "Лёгкий солнцезащитный флюид от UVA/UVB-лучей с увлажняющим эффектом, не оставляет белых следов и жирного блеска (50 мл).",
     "partnerPrice": 992,
     "retailPrice": 1984,
-    "image": "/products/SEALUXE/sealuxe22.jpg"
+    "image": "products/SEALUXE/sealuxe22.jpg"
   },
   {
     "id": 41,
@@ -366,7 +366,7 @@
     "desc": "Нежный гель для душа с экстрактом и лепестками дамасской розы для бережного очищения, увлажнения и цветочного аромата кожи (500 мл).",
     "partnerPrice": 520,
     "retailPrice": 1040,
-    "image": "/products/Carich/carich.avif"
+    "image": "products/Carich/carich.avif"
   },
   {
     "id": 42,
@@ -375,7 +375,7 @@
     "desc": "Лёгкое питательное молочко для тела с розовой водой для смягчения, гладкости и устранения сухости после душа (260 мл).",
     "partnerPrice": 460,
     "retailPrice": 920,
-    "image": "/products/Carich/carich2.avif"
+    "image": "products/Carich/carich2.avif"
   },
   {
     "id": 43,
@@ -384,7 +384,7 @@
     "desc": "Расслабляющий гель для душа с натуральным экстрактом и лепестками лаванды для мягкого очищения и снятия усталости (500 мл).",
     "partnerPrice": 520,
     "retailPrice": 1040,
-    "image": "/products/Carich/carich3.avif"
+    "image": "products/Carich/carich3.avif"
   },
   {
     "id": 44,
@@ -393,7 +393,7 @@
     "desc": "Мягкие гипоаллергенные салфетки из нетканого полотна на очищенной воде без спирта и отдушек для нежной кожи малышей (80 шт).",
     "partnerPrice": 165,
     "retailPrice": 330,
-    "image": "/products/Carich/carich4.avif"
+    "image": "products/Carich/carich4.avif"
   },
   {
     "id": 45,
@@ -402,7 +402,7 @@
     "desc": "Освежающий цитрусовый гель для душа с витамином С и экстрактом мандарина для бодрости и тонуса кожи (500 мл).",
     "partnerPrice": 450,
     "retailPrice": 900,
-    "image": "/products/Carich/carich5.avif"
+    "image": "products/Carich/carich5.avif"
   },
   {
     "id": 46,
@@ -411,7 +411,7 @@
     "desc": "Отшелушивающий скраб с натуральными частицами и экстрактом клубники для обновления, гладкости и мягкости кожи (250 г).",
     "partnerPrice": 540,
     "retailPrice": 1080,
-    "image": "/products/Carich/carich6.avif"
+    "image": "products/Carich/carich6.avif"
   },
   {
     "id": 47,
@@ -420,7 +420,7 @@
     "desc": "Мягкий бессульфатный шампунь с экстрактом лаванды для бережного очищения, объёма и блеска волос (400 мл).",
     "partnerPrice": 510,
     "retailPrice": 1020,
-    "image": "/products/Carich/carich7.avif"
+    "image": "products/Carich/carich7.avif"
   },
   {
     "id": 48,
@@ -429,7 +429,7 @@
     "desc": "Укрепляющий шампунь с соком корня имбиря для стимуляции роста волос, питания корней и борьбы с выпадением (500 мл).",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/Carich/carich8.avif"
+    "image": "products/Carich/carich8.avif"
   },
   {
     "id": 49,
@@ -438,7 +438,7 @@
     "desc": "Нежный крем-лосьон с соком персика и ниацинамидом для бархатистой, увлажнённой и сияющей кожи (250 мл).",
     "partnerPrice": 440,
     "retailPrice": 880,
-    "image": "/products/Carich/carich9.avif"
+    "image": "products/Carich/carich9.avif"
   },
   {
     "id": 50,
@@ -447,7 +447,7 @@
     "desc": "Охлаждающие очищающие салфетки в компактной упаковке для мгновенной свежести кожи лица и рук в жаркую погоду.",
     "partnerPrice": 145,
     "retailPrice": 290,
-    "image": "/products/Carich/carich10.avif"
+    "image": "products/Carich/carich10.avif"
   },
   {
     "id": 51,
@@ -456,7 +456,7 @@
     "desc": "Восстанавливающий бальзам с имбирным маслом для укрепления, лёгкого расчёсывания и здорового блеска волос (500 мл).",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/Carich/carich11.avif"
+    "image": "products/Carich/carich11.avif"
   },
   {
     "id": 52,
@@ -465,7 +465,7 @@
     "desc": "Разглаживающий бальзам для волос с экстрактом лаванды для защиты от сухости, ломкости и пушистости (400 мл).",
     "partnerPrice": 510,
     "retailPrice": 1020,
-    "image": "/products/Carich/carich12.avif"
+    "image": "products/Carich/carich12.avif"
   },
   {
     "id": 53,
@@ -474,7 +474,7 @@
     "desc": "Деликатный гель с нейтральным pH, молочной кислотой и экстрактом зелёного чая для ежедневного комфорта и защиты (200 мл).",
     "partnerPrice": 360,
     "retailPrice": 720,
-    "image": "/products/Carich/carich13.avif"
+    "image": "products/Carich/carich13.avif"
   },
   {
     "id": 54,
@@ -483,7 +483,7 @@
     "desc": "Очищающий шампунь с экстрактом мяты и морскими минералами для длительной свежести кожи головы и защиты от перхоти (500 мл).",
     "partnerPrice": 480,
     "retailPrice": 960,
-    "image": "/products/Carich/carich14.avif"
+    "image": "products/Carich/carich14.avif"
   },
   {
     "id": 55,
@@ -492,7 +492,7 @@
     "desc": "Лёгкий освежающий антиперспирант с растительными экстрактами для надёжной защиты от запаха без следов на одежде (100 мл).",
     "partnerPrice": 340,
     "retailPrice": 680,
-    "image": "/products/Carich/carich15.avif"
+    "image": "products/Carich/carich15.avif"
   },
   {
     "id": 56,
@@ -501,7 +501,7 @@
     "desc": "Мягкий крем для быстрого и безболезненного удаления нежелательных волос на теле без раздражения кожи (100 г).",
     "partnerPrice": 390,
     "retailPrice": 780,
-    "image": "/products/Carich/carich16.avif"
+    "image": "products/Carich/carich16.avif"
   },
   {
     "id": 57,
@@ -510,7 +510,7 @@
     "desc": "Деликатный роликовый дезодорант без спирта с освежающим ароматом для комфортной защиты на весь день (50 мл).",
     "partnerPrice": 280,
     "retailPrice": 560,
-    "image": "/products/Carich/carich17.avif"
+    "image": "products/Carich/carich17.avif"
   },
   {
     "id": 58,
@@ -519,7 +519,7 @@
     "desc": "Интенсивная питательная маска с экстрактом имбиря и аминокислотами для глубокого восстановления повреждённых волос (500 мл).",
     "partnerPrice": 530,
     "retailPrice": 1060,
-    "image": "/products/Carich/carich18.avif"
+    "image": "products/Carich/carich18.avif"
   },
   {
     "id": 59,
@@ -528,7 +528,7 @@
     "desc": "Гелевый поглотитель запахов в баночке с бодрящим цитрусовым ароматом для ванной, шкафа, кухни или автомобиля (150 г).",
     "partnerPrice": 195,
     "retailPrice": 390,
-    "image": "/products/Carich/carich19.avif"
+    "image": "products/Carich/carich19.avif"
   },
   {
     "id": 60,
@@ -537,7 +537,7 @@
     "desc": "Гелевый освежитель для нейтрализации неприятных запахов и создания лёгкой морской свежести в помещении (150 г).",
     "partnerPrice": 195,
     "retailPrice": 390,
-    "image": "/products/Carich/carich20.avif"
+    "image": "products/Carich/carich20.avif"
   },
   {
     "id": 61,
@@ -546,7 +546,7 @@
     "desc": "Питательный крем-флюид с дозатором для быстрого увлажнения и восстановления эластичности сухой кожи тела (300 мл).",
     "partnerPrice": 460,
     "retailPrice": 920,
-    "image": "/products/Carich/carich21.avif"
+    "image": "products/Carich/carich21.avif"
   },
   {
     "id": 62,
@@ -555,7 +555,7 @@
     "desc": "Лёгкий защитный крем для рук для интенсивного увлажнения, смягчения кутикулы и защиты от сухости (60 г).",
     "partnerPrice": 210,
     "retailPrice": 420,
-    "image": "/products/Carich/carich22.avif"
+    "image": "products/Carich/carich22.avif"
   },
   {
     "id": 63,
@@ -564,7 +564,7 @@
     "desc": "Гелевый освежитель воздуха с нежным цветочно-фруктовым ароматом для дома и гардеробной (150 г).",
     "partnerPrice": 195,
     "retailPrice": 390,
-    "image": "/products/Carich/carich23.avif"
+    "image": "products/Carich/carich23.avif"
   },
   {
     "id": 64,
@@ -573,7 +573,7 @@
     "desc": "Парфюмированные гранулы для стиральной машины, придающие белью длительную свежесть, мягкость и антистатический эффект (200 г).",
     "partnerPrice": 470,
     "retailPrice": 940,
-    "image": "/products/Carich/carich24.jpg"
+    "image": "products/Carich/carich24.jpg"
   },
   {
     "id": 65,
@@ -582,7 +582,7 @@
     "desc": "Мягкое жидкое мыло с дозатором для бережного очищения и увлажнения кожи рук всей семьи (500 мл).",
     "partnerPrice": 310,
     "retailPrice": 620,
-    "image": "/products/Carich/carich24.avif"
+    "image": "products/Carich/carich24.avif"
   },
   {
     "id": 66,
@@ -591,7 +591,7 @@
     "desc": "Нежное туалетное мыло с протеинами шёлка и растительными маслами для мягкого очищения лица и тела без пересушивания (100 г).",
     "partnerPrice": 220,
     "retailPrice": 440,
-    "image": "/products/Carich/carich25.jpg"
+    "image": "products/Carich/carich25.jpg"
   },
   {
     "id": 67,
@@ -600,7 +600,7 @@
     "desc": "Концентрированный ополаскиватель для смягчения тканей, лёгкой глажки и нежного аромата лаванды после стирки (500 мл).",
     "partnerPrice": 380,
     "retailPrice": 760,
-    "image": "/products/Carich/carich26.webp"
+    "image": "products/Carich/carich26.webp"
   },
   {
     "id": 68,
@@ -609,7 +609,7 @@
     "desc": "Экологичный кондиционер с растительными компонентами для защиты волокон ткани и свежего цветочного аромата (500 мл).",
     "partnerPrice": 380,
     "retailPrice": 760,
-    "image": "/products/Carich/carich27.webp"
+    "image": "products/Carich/carich27.webp"
   },
   {
     "id": 69,
@@ -618,7 +618,7 @@
     "desc": "Освежающее мыло с соком алоэ вера для деликатного очищения и защиты кожи рук от сухости (500 мл).",
     "partnerPrice": 295,
     "retailPrice": 590,
-    "image": "/products/Carich/carich28.png"
+    "image": "products/Carich/carich28.png"
   },
   {
     "id": 70,
@@ -627,7 +627,7 @@
     "desc": "Ароматное крем-мыло с фруктовыми экстрактами для мягкого очищения и бархатистости кожи рук (500 мл).",
     "partnerPrice": 295,
     "retailPrice": 590,
-    "image": "/products/Carich/carich29.avif"
+    "image": "products/Carich/carich29.avif"
   },
   {
     "id": 71,
@@ -636,7 +636,7 @@
     "desc": "Универсальный успокаивающий гель в баночке с натуральным соком алоэ для увлажнения лица и тела после солнца или бритья (220 г).",
     "partnerPrice": 390,
     "retailPrice": 780,
-    "image": "/products/Carich/carich30.jpg"
+    "image": "products/Carich/carich30.jpg"
   },
   {
     "id": 72,
@@ -645,7 +645,7 @@
     "desc": "Освежающий шампунь с экстрактом листьев зелёного чая для глубокого очищения и лёгкости волос у корней (500 мл).",
     "partnerPrice": 470,
     "retailPrice": 940,
-    "image": "/products/Carich/carich31.webp"
+    "image": "products/Carich/carich31.webp"
   },
   {
     "id": 73,
@@ -654,7 +654,7 @@
     "desc": "Тонизирующее средство с бамбуковым углём и ментолом для глубокого очищения волос и тела с мужским ароматом (500 мл).",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/Carich/carich32.avif"
+    "image": "products/Carich/carich32.avif"
   },
   {
     "id": 74,
@@ -663,7 +663,7 @@
     "desc": "Питательный крем с экстрактом алоэ для быстрого восстановления, заживления и смягчения сухой кожи рук (80 г).",
     "partnerPrice": 190,
     "retailPrice": 380,
-    "image": "/products/Carich/carich33.jpg"
+    "image": "products/Carich/carich33.jpg"
   },
   {
     "id": 75,
@@ -672,7 +672,7 @@
     "desc": "Несмываемое масло с арганой и витамином E для блеска, питания и защиты секущихся кончиков без утяжеления (70 мл).",
     "partnerPrice": 480,
     "retailPrice": 960,
-    "image": "/products/Carich/carich34.jpg"
+    "image": "products/Carich/carich34.jpg"
   },
   {
     "id": 76,
@@ -681,7 +681,7 @@
     "desc": "Успокаивающий крем для рук с ромашкой и глицерином для защиты кожи от ветра, холода и бытовой химии (75 г).",
     "partnerPrice": 190,
     "retailPrice": 380,
-    "image": "/products/Carich/carich35.png"
+    "image": "products/Carich/carich35.png"
   },
   {
     "id": 77,
@@ -690,7 +690,7 @@
     "desc": "Плотные салфетки с цитрусовой формулой для быстрого удаления жира и загрязнений с плит, столов и кухонной техники (80 шт).",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/Carich/carich36.webp"
+    "image": "products/Carich/carich36.webp"
   },
   {
     "id": 78,
@@ -699,7 +699,7 @@
     "desc": "Экологичные салфетки с растительными ПАВ для быстрого очищения посуды, раковины и столешниц без смывания (80 шт).",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/Carich/carich37.jpg"
+    "image": "products/Carich/carich37.jpg"
   },
   {
     "id": 79,
@@ -708,7 +708,7 @@
     "desc": "Универсальные мягкие салфетки с клапаном для гигиенического очищения кожи рук и лица в дороге и дома (80 шт).",
     "partnerPrice": 175,
     "retailPrice": 350,
-    "image": "/products/Carich/carich38.jpg"
+    "image": "products/Carich/carich38.jpg"
   },
   {
     "id": 80,
@@ -717,7 +717,7 @@
     "desc": "Бальзам-ополаскиватель без спирта с экстрактом прополиса и мяты для защиты дёсен, профилактики кариеса и свежего дыхания (250 мл).",
     "partnerPrice": 320,
     "retailPrice": 640,
-    "image": "/products/Carich/carich39.webp"
+    "image": "products/Carich/carich39.webp"
   },
   {
     "id": 81,
@@ -726,7 +726,7 @@
     "desc": "Зубная паста с комплексным действием для бережного осветления эмали, удаления налёта и поддержания здоровой микрофлоры (120 г).",
     "partnerPrice": 310,
     "retailPrice": 620,
-    "image": "/products/Carich/carich40.avif"
+    "image": "products/Carich/carich40.avif"
   },
   {
     "id": 82,
@@ -735,7 +735,7 @@
     "desc": "Безопасная гелевая зубная паста с ксилитом и кальцием для бережного очищения и защиты молочных зубов от кариеса (60 г).",
     "partnerPrice": 210,
     "retailPrice": 420,
-    "image": "/products/Carich/carich41.jpg"
+    "image": "products/Carich/carich41.jpg"
   },
   {
     "id": 83,
@@ -744,7 +744,7 @@
     "desc": "Подарочный дорожный комплект с отбеливающей зубной пастой и ультрамягкой зубной щёткой в футляре.",
     "partnerPrice": 430,
     "retailPrice": 860,
-    "image": "/products/Carich/carich42.webp"
+    "image": "products/Carich/carich42.webp"
   },
   {
     "id": 84,
@@ -753,7 +753,7 @@
     "desc": "Гелевая паста для длительной свежести дыхания, укрепления зубной эмали и профилактики образования зубного камня (120 г).",
     "partnerPrice": 260,
     "retailPrice": 520,
-    "image": "/products/Carich/carich43.png"
+    "image": "products/Carich/carich43.png"
   },
   {
     "id": 85,
@@ -762,7 +762,7 @@
     "desc": "Лечебно-профилактическая паста с экстрактами целебных трав для снижения кровоточивости и чувствительности дёсен (120 г).",
     "partnerPrice": 270,
     "retailPrice": 540,
-    "image": "/products/Carich/carich44.webp"
+    "image": "products/Carich/carich44.webp"
   },
   {
     "id": 86,
@@ -771,7 +771,7 @@
     "desc": "Очищающая паста с натуральной морской солью для глубокого очищения, укрепления дёсен и естественной белизны зубов (120 г).",
     "partnerPrice": 260,
     "retailPrice": 520,
-    "image": "/products/Carich/carich45.avif"
+    "image": "products/Carich/carich45.avif"
   },
   {
     "id": 87,
@@ -780,7 +780,7 @@
     "desc": "Крем-мыло с протеинами молока и овсяным экстрактом для деликатного очищения и смягчения чувствительной кожи (100 г).",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/Carich/carich46.jpg"
+    "image": "products/Carich/carich46.jpg"
   },
   {
     "id": 88,
@@ -789,7 +789,7 @@
     "desc": "Набор из 10 мягких зубных щёток с антибактериальной щетиной для бережного очищения межзубных промежутков и массажа дёсен.",
     "partnerPrice": 590,
     "retailPrice": 1180,
-    "image": "/products/Carich/carich47.webp"
+    "image": "products/Carich/carich47.webp"
   },
   {
     "id": 89,
@@ -798,7 +798,7 @@
     "desc": "Комплект из 4 щёток с тонкой щетиной, обогащённой древесным углём, для эффективного удаления налёта без травмирования эмали.",
     "partnerPrice": 320,
     "retailPrice": 640,
-    "image": "/products/Carich/carich48.jpeg"
+    "image": "products/Carich/carich48.jpeg"
   },
   {
     "id": 90,
@@ -807,7 +807,7 @@
     "desc": "Пара эргономичных зубных щёток с деликатной щетиной для ежедневного бережного ухода за чувствительными зубами и дёснами.",
     "partnerPrice": 190,
     "retailPrice": 380,
-    "image": "/products/Carich/carich49.avif"
+    "image": "products/Carich/carich49.avif"
   },
   {
     "id": 91,
@@ -816,7 +816,7 @@
     "desc": "Нежное средство для умывания с экстрактом листьев зелёного чая и каррагинаном, которое образует густую муссовую пену, глубоко очищает поры, освежает и сохраняет естественную увлажнённость кожи (100 г).",
     "partnerPrice": 216,
     "retailPrice": 432,
-    "image": "/products/SEALUXE/sealuxe23.jpg"
+    "image": "products/SEALUXE/sealuxe23.jpg"
   },
   {
     "id": 92,
@@ -825,7 +825,7 @@
     "desc": "Питательный крем с маслом карите (ши), маслом авокадо и экстрактом мёда для глубокого увлажнения, смягчения сухой кожи и восстановления защитного барьера рук (50 г).",
     "partnerPrice": 109,
     "retailPrice": 218,
-    "image": "/products/Carich/carich50.webp"
+    "image": "products/Carich/carich50.webp"
   },
   {
     "id": 93,
@@ -834,7 +834,7 @@
     "desc": "Шипучие прессованные конфеты с пробиотиками и экстрактом клюквы для свежести дыхания, нормализации микрофлоры полости рта и поддержки пищеварения (15 г, 30 шт × 0,5 г).",
     "partnerPrice": 317,
     "retailPrice": 634,
-    "image": "/products/Nilrich/nilrich19.jpg"
+    "image": "products/Nilrich/nilrich19.jpg"
   },
   {
     "id": 95,
@@ -843,7 +843,7 @@
     "desc": "Отборный полуферментированный чай улун в индивидуальных пакетиках с глубоким цветочным ароматом и мягким освежающим вкусом для тонуса и гармонии (60 г, 20 пакетиков × 3 г).",
     "partnerPrice": 556,
     "retailPrice": 1112,
-    "image": "/products/Nilrich/nilrich21.webp"
+    "image": "products/Nilrich/nilrich21.webp"
   },
   {
     "id": 96,
@@ -852,7 +852,7 @@
     "desc": "Комплекс для защиты зрения с экстрактом черники, лютеином и бета-каротином для снятия зрительной усталости при работе за компьютером и телефоном (30 г, 60 капсул).",
     "partnerPrice": 1100,
     "retailPrice": 2200,
-    "image": "/products/Nilrich/nilrich22.avif"
+    "image": "products/Nilrich/nilrich22.avif"
   },
   {
     "id": 97,
@@ -861,7 +861,7 @@
     "desc": "Натуральный чай с нежным ароматом цветущего жасмина, богатый антиоксидантами для укрепления иммунитета, снятия стресса и свежести дыхания (60 г, 20 пакетиков × 3 г).",
     "partnerPrice": 505,
     "retailPrice": 1010,
-    "image": "/products/Nilrich/nilrich20.jpg"
+    "image": "products/Nilrich/nilrich20.jpg"
   },
   {
     "id": 98,
@@ -870,7 +870,7 @@
     "desc": "Натуральное масло семян чёрного тмина холодного отжима в мягких желатиновых капсулах для укрепления иммунитета, поддержки здоровья сердца и сосудов, комфортного пищеварения и улучшения состояния кожи и волос (42 г).",
     "partnerPrice": 1650,
     "retailPrice": 3300,
-    "image": "/products/Nilrich/nilrich23.jpg"
+    "image": "products/Nilrich/nilrich23.jpg"
   },
   {
     "id": 99,
@@ -879,7 +879,7 @@
     "desc": "Концентрированное жидкое средство (гель) для стирки с экстрактом камелии и антибактериальным эффектом: глубоко удаляет пятна, устраняет неприятные запахи, сохраняет мягкость и цвет тканей при ручной и машинной стирке (1,8 кг).",
     "partnerPrice": 600,
     "retailPrice": 1200,
-    "image": "/products/ILIFE/ilife.avif"
+    "image": "products/ILIFE/ilife.avif"
   },
   {
     "id": 99,
@@ -888,7 +888,7 @@
     "desc": "Антибактериальный стиральный порошок «Камелия» обогащён мягкими гликозидами, ферментами и бактерицидами. Глубоко очищает одежду от пятен и бактерий, сохраняя мягкость и свежесть тканей (1,8 кг).",
     "partnerPrice": 600,
     "retailPrice": 1199,
-    "image": "/products/ILIFE/ilife.avif"
+    "image": "products/ILIFE/ilife.avif"
   },
   {
     "id": 100,
@@ -897,7 +897,7 @@
     "desc": "Дезодорирующий жидкий стиральный порошок, обогащённый мягкими гликозидами, поверхностно-активными веществами и ферментными компонентами. Эффективно удаляет загрязнения и дарит одежде длительный аромат свежести (1,8 кг).",
     "partnerPrice": 586,
     "retailPrice": 1173,
-    "image": "/products/ILIFE/ilife2.avif"
+    "image": "products/ILIFE/ilife2.avif"
   },
   {
     "id": 101,
@@ -906,7 +906,7 @@
     "desc": "Лёгкий освежающий тонер с аминокислотным комплексом для ежедневного увлажнения, смягчения и поддержания естественного гидробаланса кожи лица.",
     "partnerPrice": 395,
     "retailPrice": 790,
-    "image": "/products/ILIFE/ilife3.avif"
+    "image": "products/ILIFE/ilife3.avif"
   },
   {
     "id": 102,
@@ -915,7 +915,7 @@
     "desc": "Ночные гигиенические прокладки с шафраном и охлаждающим эффектом дарят ощущение прохлады и свежести, быстро удерживают влагу и обеспечивают надёжную защиту и циркуляцию воздуха в течение ночи (290 мм, 6 шт).",
     "partnerPrice": 215,
     "retailPrice": 430,
-    "image": "/products/ILIFE/ilife4.avif"
+    "image": "products/ILIFE/ilife4.avif"
   },
   {
     "id": 103,
@@ -924,7 +924,7 @@
     "desc": "Экологичный кондиционер на растительной основе для смягчения волокон ткани, снятия статического электричества и облегчения глажки белья.",
     "partnerPrice": 340,
     "retailPrice": 680,
-    "image": "/products/ILIFE/ilife5.webp"
+    "image": "products/ILIFE/ilife5.webp"
   },
   {
     "id": 104,
@@ -933,7 +933,7 @@
     "desc": "Дышащие ночные прокладки из мягкого хлопка с турмалиновым анионовым чипом, быстро впитывают влагу и надёжно защищают от протеканий во время сна.",
     "partnerPrice": 198,
     "retailPrice": 396,
-    "image": "/products/ILIFE/ilife6.avif"
+    "image": "products/ILIFE/ilife6.avif"
   },
   {
     "id": 105,
@@ -942,7 +942,7 @@
     "desc": "Ультратонкие дышащие ежедневные прокладки с мягкой хлопковой поверхностью и анионовым чипом для свежести, чистоты и комфорта на каждый день (20 шт).",
     "partnerPrice": 168,
     "retailPrice": 336,
-    "image": "/products/ILIFE/ilife7.avif"
+    "image": "products/ILIFE/ilife7.avif"
   },
   {
     "id": 106,
@@ -951,7 +951,7 @@
     "desc": "Комплексный подарочный набор дневных, ночных и ежедневных хлопковых гигиенических прокладок с анионовым чипом в фирменной коробке.",
     "partnerPrice": 890,
     "retailPrice": 1780,
-    "image": "/products/ILIFE/ilife8.webp"
+    "image": "products/ILIFE/ilife8.webp"
   },
   {
     "id": 107,
@@ -960,7 +960,7 @@
     "desc": "Компактный гель с натуральным соком листьев алоэ вера и гиалуроновой кислотой для ежедневного увлажнения, смягчения и успокоения кожи лица и тела (50 г).",
     "partnerPrice": 195,
     "retailPrice": 390,
-    "image": "/products/ILIFE/ilife5.webp"
+    "image": "products/ILIFE/ilife5.webp"
   },
   {
     "id": 108,
@@ -969,7 +969,7 @@
     "desc": "Формула с натуральным соком алоэ вера, гиалуроновой кислотой и экстрактом тремеллы восполняет недостаток влаги, поддерживает естественный гидробаланс и успокаивает кожу после солнца, ветра или сухого воздуха (180 г).",
     "partnerPrice": 385,
     "retailPrice": 770,
-    "image": "/products/ILIFE/ilife9.png"
+    "image": "products/ILIFE/ilife9.png"
   },
   {
     "id": 109,
@@ -978,7 +978,7 @@
     "desc": "Розовый гель с экстрактом алоэ вера создан для интенсивного увлажнения, смягчения и ежедневного ухода за кожей. Лёгкая гелевая текстура быстро впитывается и дарит ощущение свежести без липкости (180 г).",
     "partnerPrice": 385,
     "retailPrice": 770,
-    "image": "/products/ILIFE/ilife11.png"
+    "image": "products/ILIFE/ilife11.png"
   },
   {
     "id": 110,
@@ -987,7 +987,7 @@
     "desc": "Универсальный успокаивающий гель с соком листьев алоэ вера в тубе для быстрого увлажнения и восстановления кожи после загара, ветра или бритья (50 г).",
     "partnerPrice": 195,
     "retailPrice": 390,
-    "image": "/products/ILIFE/ilife10.webp"
+    "image": "products/ILIFE/ilife10.webp"
   },
   {
     "id": 111,
@@ -996,7 +996,7 @@
     "desc": "Концентрированное экологичное средство на растительной основе для машинной и ручной стирки всех типов тканей: эффективно удаляет пятна, сохраняет цвет и полностью выполаскивается (2 кг).",
     "partnerPrice": 713,
     "retailPrice": 1426,
-    "image": "/products/ILIFE/ilife12.jpg"
+    "image": "products/ILIFE/ilife12.jpg"
   },
   {
     "id": 112,
@@ -1005,7 +1005,7 @@
     "desc": "Нежные очищающие салфетки для быстрого и комфортного снятия макияжа с лица, глаз и губ без интенсивного трения, липкости и стянутости.",
     "partnerPrice": 185,
     "retailPrice": 370,
-    "image": "/products/ILIFE/ilife13.webp"
+    "image": "products/ILIFE/ilife13.webp"
   },
   {
     "id": 113,
@@ -1014,7 +1014,7 @@
     "desc": "Воздушная пенная текстура с экстрактом алоэ вера, глицерином и витамином Е деликатно удаляет загрязнения, поддерживает естественный уровень увлажнения кожи рук и легко смывается водой (500 мл).",
     "partnerPrice": 385,
     "retailPrice": 770,
-    "image": "/products/ILIFE/ilife14.jpg"
+    "image": "products/ILIFE/ilife14.jpg"
   },
   {
     "id": 114,
@@ -1023,7 +1023,7 @@
     "desc": "Специальный пятновыводитель для эффективного удаления потожировых и стойких загрязнений с воротничков, манжет и светлой одежды перед стиркой.",
     "partnerPrice": 280,
     "retailPrice": 560,
-    "image": "/products/ILIFE/ilife15.jpg"
+    "image": "products/ILIFE/ilife15.jpg"
   },
   {
     "id": 115,
@@ -1032,7 +1032,7 @@
     "desc": "Согревающие травяные пластыри с растительными экстрактами для поддерживающего ухода, снятия мышечного напряжения и ежедневного комфорта (12 шт).",
     "partnerPrice": 325,
     "retailPrice": 649,
-    "image": "/products/ILIFE/ilife16.jpg"
+    "image": "products/ILIFE/ilife16.jpg"
   },
   {
     "id": 116,
@@ -1041,7 +1041,7 @@
     "desc": "Мужское бельё из дышащего эластичного материала с широким поддерживающим поясом для коррекции линии талии и комфортной фиксации поясницы.",
     "partnerPrice": 980,
     "retailPrice": 1960,
-    "image": "/products/ILIFE/ilife17.webp"
+    "image": "products/ILIFE/ilife17.webp"
   },
   {
     "id": 117,
@@ -1050,7 +1050,7 @@
     "desc": "Концентрированные гелевые капсулы для стирки белья с цветочной композицией: глубоко удаляют пятна, смягчают ткани, защищают цвет и придают стойкий аромат свежести.",
     "partnerPrice": 545,
     "retailPrice": 1089,
-    "image": "/products/ILIFE/ilife18.png"
+    "image": "products/ILIFE/ilife18.png"
   },
   {
     "id": 118,
@@ -1059,7 +1059,7 @@
     "desc": "Моющее средство на основе очищенной воды, предназначенное для эффективного и безопасного мытья посуды, овощей и фруктов (1 кг).",
     "partnerPrice": 274,
     "retailPrice": 548,
-    "image": "/products/ILIFE/ilife19.jpg"
+    "image": "products/ILIFE/ilife19.jpg"
   },
   {
     "id": 119,
@@ -1068,7 +1068,7 @@
     "desc": "Нежная увлажняющая эмульсия с аминокислотами для смягчения, питания и поддержания защитного барьера кожи лица и тела.",
     "partnerPrice": 420,
     "retailPrice": 840,
-    "image": "/products/ILIFE/ilife20.jpg"
+    "image": "products/ILIFE/ilife20.jpg"
   },
   {
     "id": 120,
@@ -1077,7 +1077,7 @@
     "desc": "Питательный крем с антиоксидантным комплексом SOD, протеином, мёдом, коллагеном и гиалуроновой кислотой для глубокого увлажнения, упругости и защиты кожи без жирного блеска (100 г).",
     "partnerPrice": 263,
     "retailPrice": 525,
-    "image": "/products/ILIFE/ilife21.jpg"
+    "image": "products/ILIFE/ilife21.jpg"
   },
   {
     "id": 121,
@@ -1086,7 +1086,7 @@
     "desc": "Быстрорастворимые листы для машинной и ручной стирки, сочетающие очищение, кондиционирование и свежий аромат льна. Полностью растворяются в воде (40 листов).",
     "partnerPrice": 395,
     "retailPrice": 790,
-    "image": "/products/ILIFE/ilife22.avif"
+    "image": "products/ILIFE/ilife22.avif"
   },
   {
     "id": 122,
@@ -1095,7 +1095,7 @@
     "desc": "Эффективный спрей-пятновыводитель для предварительной обработки сложных загрязнений на воротничках, манжетах, одежде и домашнем текстиле перед стиркой.",
     "partnerPrice": 360,
     "retailPrice": 720,
-    "image": "/products/ILIFE/ilife23.jpg"
+    "image": "products/ILIFE/ilife23.jpg"
   },
   {
     "id": 123,
@@ -1104,7 +1104,7 @@
     "desc": "Жемчужный крем PINK POINT сочетает уходовые и выравнивающие свойства, помогая быстро увлажнить кожу и придать ей более свежий и сияющий вид. Формула обогащена гидролизованным жемчугом, ниацинамидом, гиалуронатом натрия, пантенолом и бета-глюканом для мягкости, гладкости и комфорта кожи (50 г).",
     "partnerPrice": 648,
     "retailPrice": 1296,
-    "image": "/products/Pinkpoint/pinkpoint.avif"
+    "image": "products/Pinkpoint/pinkpoint.avif"
   },
   {
     "id": 124,
@@ -1113,7 +1113,7 @@
     "desc": "Прочные полиэтиленовые пакеты из пищевого полиэтилена для хранения продуктов в холодильнике, заморозки и бытовых нужд. Надёжно защищают от влаги, пыли и посторонних запахов при температуре от −30 до +110 °C (100 шт).",
     "partnerPrice": 210,
     "retailPrice": 420,
-    "image": "/products/KARDLI/kardli.avif"
+    "image": "products/KARDLI/kardli.avif"
   },
   {
     "id": 125,
@@ -1122,7 +1122,7 @@
     "desc": "Автоматический ароматический диффузор с мягкой тёплой подсветкой и таймером распыления. Подходит для настольного и настенного размещения в спальне, гостиной или ванной комнате.",
     "partnerPrice": 1850,
     "retailPrice": 3700,
-    "image": "/products/KARDLI/kardli2.webp"
+    "image": "products/KARDLI/kardli2.webp"
   },
   {
     "id": 126,
@@ -1131,7 +1131,7 @@
     "desc": "Многофункциональный стайлер-фен со сменными насадками для бережной сушки, выпрямления, создания прикорневого объёма и локонов без перегрева волос.",
     "partnerPrice": 4890,
     "retailPrice": 9780,
-    "image": "/products/KARDLI/kardli3.jpg"
+    "image": "products/KARDLI/kardli3.jpg"
   },
   {
     "id": 127,
@@ -1140,7 +1140,7 @@
     "desc": "Электрическая мясорубка Kardli для быстрого измельчения мяса, рыбы, овощей и других продуктов. Компактный корпус и металлический шнек рассчитаны на удобное повседневное использование.",
     "partnerPrice": 4650,
     "retailPrice": 9300,
-    "image": "/products/KARDLI/kardli4.jpg"
+    "image": "products/KARDLI/kardli4.jpg"
   },
   {
     "id": 128,
@@ -1149,7 +1149,7 @@
     "desc": "Двухъярусная пароварка-мантоварка со стеклянной крышкой из высококачественной нержавеющей стали. Подходит для приготовления блюд на пару и использования нижнего яруса как обычной кастрюли.",
     "partnerPrice": 3450,
     "retailPrice": 6900,
-    "image": "/products/KARDLI/kardli5.jpg"
+    "image": "products/KARDLI/kardli5.jpg"
   },
   {
     "id": 129,
@@ -1158,7 +1158,7 @@
     "desc": "Высокие дышащие носки из мягкой антибактериальной смеси (вискоза 43,6%, хлопок 27,7%, нейлон 26,5%, спандекс 2,2%) с укреплёнными зонами повышенной износостойкости и комфортной резинкой.",
     "partnerPrice": 440,
     "retailPrice": 880,
-    "image": "/products/KARDLI/kardli6.png"
+    "image": "products/KARDLI/kardli6.png"
   },
   {
     "id": 130,
@@ -1167,7 +1167,7 @@
     "desc": "Стильная термокружка-заварник из двухслойного боросиликатного стекла, устойчивого к перепадам температур от −20 °C до +100 °C. Оснащена съёмным фильтром-ситечком из нержавеющей стали 304 и герметичной крышкой с силиконовым уплотнением. Объём — 280 мл, размер — 6,6 × 19,5 см.",
     "partnerPrice": 549,
     "retailPrice": 1098,
-    "image": "/products/KARDLI/kardli7.png"
+    "image": "products/KARDLI/kardli7.png"
   },
   {
     "id": 131,
@@ -1176,7 +1176,7 @@
     "desc": "Пузырьковые чистящие салфетки CARICH со встроенным моющим средством, которое активируется при контакте с водой и образует густую пену, эффективно удаляющую жир, загрязнения и бытовые пятна без дополнительных средств (50 шт).",
     "partnerPrice": 402,
     "retailPrice": 803,
-    "image": "/products/Carich/carich56.avif"
+    "image": "products/Carich/carich56.avif"
   },
   {
     "id": 132,
@@ -1185,7 +1185,7 @@
     "desc": "Деликатное очищающее средство на основе аминокислот и иорданской морской соли для глубокого очищения пор, борьбы с избытком себума и поддержания свежести кожи без сухости и стянутости.",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/GreenLeaf/greenleaf25.webp"
+    "image": "products/GreenLeaf/greenleaf25.webp"
   },
   {
     "id": 133,
@@ -1194,7 +1194,7 @@
     "desc": "Отшелушивающий скраб SEALUXE с натуральными микрочастицами скорлупы грецкого ореха бережно удаляет ороговевшие клетки, загрязнения и излишки себума, делая кожу более гладкой и мягкой (100 г).",
     "partnerPrice": 451,
     "retailPrice": 902,
-    "image": "/products/SEALUXE/sealuxe31.jpg"
+    "image": "products/SEALUXE/sealuxe31.jpg"
   },
   {
     "id": 134,
@@ -1203,7 +1203,7 @@
     "desc": "Охлаждающий гель с растительными экстрактами для быстрого снятия мышечного напряжения, усталости и тяжести в ногах, шее, плечах и пояснице после физических нагрузок.",
     "partnerPrice": 1098,
     "retailPrice": 2196,
-    "image": "/products/Carich/carich55.avif"
+    "image": "products/Carich/carich55.avif"
   },
   {
     "id": 135,
@@ -1212,7 +1212,7 @@
     "desc": "Мелкодисперсный увлажняющий спрей с гиалуроновой кислотой и растительными экстрактами для мгновенного освежения, тонизирования и защиты кожи от сухости в течение дня.",
     "partnerPrice": 620,
     "retailPrice": 1240,
-    "image": "/products/SEALUXE/sealuxe30.png"
+    "image": "products/SEALUXE/sealuxe30.png"
   },
   {
     "id": 136,
@@ -1221,7 +1221,7 @@
     "desc": "Компактный ультразвуковой увлажнитель с прозрачным резервуаром, который преобразует воду в мелкодисперсный прохладный туман для глубокого увлажнения кожи лица и воздуха в помещении.",
     "partnerPrice": 890,
     "retailPrice": 1780,
-    "image": "/products/GreenLeaf/greenleaf24.png"
+    "image": "products/GreenLeaf/greenleaf24.png"
   },
   {
     "id": 137,
@@ -1230,7 +1230,7 @@
     "desc": "Освежающее полупрозрачное мыло с морской солью и экстрактами водорослей для глубокого очищения кожи лица и тела и поддержания водного баланса (100 г).",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/GreenLeaf/greenleaf23.jpg"
+    "image": "products/GreenLeaf/greenleaf23.jpg"
   },
   {
     "id": 138,
@@ -1239,7 +1239,7 @@
     "desc": "Травяное косметическое мыло с экстрактом листьев полыни для мягкого антибактериального очищения, успокоения раздражённой кожи и свежести (100 г).",
     "partnerPrice": 220,
     "retailPrice": 440,
-    "image": "/products/GreenLeaf/greenleaf22.jpg"
+    "image": "products/GreenLeaf/greenleaf22.jpg"
   },
   {
     "id": 139,
@@ -1248,7 +1248,7 @@
     "desc": "Нежное крем-мыло с натуральным козьим молоком и увлажняющими маслами для деликатного очищения, смягчения и питания сухой и чувствительной кожи (100 г).",
     "partnerPrice": 250,
     "retailPrice": 500,
-    "image": "/products/GreenLeaf/greenleaf21.webp"
+    "image": "products/GreenLeaf/greenleaf21.webp"
   },
   {
     "id": 140,
@@ -1257,7 +1257,7 @@
     "desc": "Косметическое мыло с розовой водой и эфирным маслом розы для нежного очищения, увлажнения и придания коже бархатистости (100 г).",
     "partnerPrice": 230,
     "retailPrice": 460,
-    "image": "/products/GreenLeaf/greenleaf20.jpg"
+    "image": "products/GreenLeaf/greenleaf20.jpg"
   },
   {
     "id": 141,
@@ -1266,7 +1266,7 @@
     "desc": "Нежное парфюмированное мыло с экстрактом цветков сакуры для мягкого ухода, выравнивания тона и свежести кожи.",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/GreenLeaf/greenleaf19.avif"
+    "image": "products/GreenLeaf/greenleaf19.avif"
   },
   {
     "id": 142,
@@ -1275,7 +1275,7 @@
     "desc": "Эластичное желейное мыло с экстрактом винограда и глицерином для деликатного очищения, увлажнения и сочного фруктового аромата (100 г).",
     "partnerPrice": 265,
     "retailPrice": 530,
-    "image": "/products/GreenLeaf/greenleaf18.webp"
+    "image": "products/GreenLeaf/greenleaf18.webp"
   },
   {
     "id": 143,
@@ -1284,7 +1284,7 @@
     "desc": "Увлажняющее желейное мыло с экстрактом спелой дыни для мягкого очищения кожи лица и тела без чувства стянутости (100 г).",
     "partnerPrice": 265,
     "retailPrice": 530,
-    "image": "/products/GreenLeaf/greenleaf17.jpg"
+    "image": "products/GreenLeaf/greenleaf17.jpg"
   },
   {
     "id": 144,
@@ -1293,7 +1293,7 @@
     "desc": "Ароматное желейное мыло с экстрактом клубники и витамином Е для бережного очищения, тонуса и мягкости кожи (100 г).",
     "partnerPrice": 265,
     "retailPrice": 530,
-    "image": "/products/GreenLeaf/greenleaf16.webp"
+    "image": "products/GreenLeaf/greenleaf16.webp"
   },
   {
     "id": 145,
@@ -1302,7 +1302,7 @@
     "desc": "Хозяйственное мыло iLiFE создано для эффективного очищения тканей, предварительной обработки пятен и отбеливания белья с нежным ароматом лаванды. Содержит глицерин и компоненты на основе растительных масел (200 г × 2 шт).",
     "partnerPrice": 318,
     "retailPrice": 636,
-    "image": "/products/GreenLeaf/greenleaf15.avif"
+    "image": "products/GreenLeaf/greenleaf15.avif"
   },
   {
     "id": 146,
@@ -1311,7 +1311,7 @@
     "desc": "Косметическое мыло с растительными экстрактами для бережного очищения, осветления тусклого тона кожи и длительного цветочного аромата (100 г).",
     "partnerPrice": 210,
     "retailPrice": 420,
-    "image": "/products/GreenLeaf/greenleaf14.avif"
+    "image": "products/GreenLeaf/greenleaf14.avif"
   },
   {
     "id": 147,
@@ -1320,7 +1320,7 @@
     "desc": "Питательный шампунь большого объёма с экстрактом корня имбиря и натурального мёда для укрепления корней, блеска и густоты волос (1000 мл).",
     "partnerPrice": 560,
     "retailPrice": 1120,
-    "image": "/products/GreenLeaf/greenleaf13.avif"
+    "image": "products/GreenLeaf/greenleaf13.avif"
   },
   {
     "id": 148,
@@ -1329,7 +1329,7 @@
     "desc": "Увлажняющий шампунь с экстрактом листьев зелёного чая для бережного очищения кожи головы, прикорневого объёма и лёгкости волос (1000 мл).",
     "partnerPrice": 560,
     "retailPrice": 1120,
-    "image": "/products/GreenLeaf/greenleaf12.avif"
+    "image": "products/GreenLeaf/greenleaf12.avif"
   },
   {
     "id": 149,
@@ -1338,7 +1338,7 @@
     "desc": "Мягкое жидкое мыло с антибактериальным комплексом и растительными экстрактами для эффективного очищения и защиты кожи рук всей семьи (480 мл).",
     "partnerPrice": 295,
     "retailPrice": 590,
-    "image": "/products/GreenLeaf/greenleaf11.avif"
+    "image": "products/GreenLeaf/greenleaf11.avif"
   },
   {
     "id": 150,
@@ -1347,7 +1347,7 @@
     "desc": "Тонизирующее мыло с экстрактом мяты и морскими минералами для глубокого очищения и длительного ощущения свежести кожи (100 г).",
     "partnerPrice": 220,
     "retailPrice": 440,
-    "image": "/products/GreenLeaf/greenleaf10.avif"
+    "image": "products/GreenLeaf/greenleaf10.avif"
   },
   {
     "id": 151,
@@ -1356,7 +1356,7 @@
     "desc": "Нежный гель для душа с экстрактом розы и увлажняющими компонентами для мягкого очищения и бархатистости кожи тела (500 мл).",
     "partnerPrice": 390,
     "retailPrice": 780,
-    "image": "/products/GreenLeaf/greenleaf9.avif"
+    "image": "products/GreenLeaf/greenleaf9.avif"
   },
   {
     "id": 152,
@@ -1365,7 +1365,7 @@
     "desc": "Освежающий гель для душа для интенсивного увлажнения, тонуса и комфорта кожи после водных процедур (500 мл).",
     "partnerPrice": 390,
     "retailPrice": 780,
-    "image": "/products/GreenLeaf/greenleaf8.avif"
+    "image": "products/GreenLeaf/greenleaf8.avif"
   },
   {
     "id": 153,
@@ -1374,7 +1374,7 @@
     "desc": "Питательный лосьон с растительными экстрактами и аминокислотами для укрепления волосяных фолликулов, снижения выпадения и поддержания баланса кожи головы.",
     "partnerPrice": 480,
     "retailPrice": 960,
-    "image": "/products/GreenLeaf/greenleaf7.avif"
+    "image": "products/GreenLeaf/greenleaf7.avif"
   },
   {
     "id": 154,
@@ -1383,7 +1383,7 @@
     "desc": "Очищающий шампунь с экстрактом мяты и цинком для устранения перхоти, снятия зуда и длительной свежести кожи головы (400 мл).",
     "partnerPrice": 410,
     "retailPrice": 820,
-    "image": "/products/GreenLeaf/greenleaf6.avif"
+    "image": "products/GreenLeaf/greenleaf6.avif"
   },
   {
     "id": 155,
@@ -1392,7 +1392,7 @@
     "desc": "Мягкий бессульфатный шампунь с комплексом аминокислот для восстановления структуры, гладкости и естественного блеска волос (400 мл).",
     "partnerPrice": 410,
     "retailPrice": 820,
-    "image": "/products/GreenLeaf/greenleaf5.avif"
+    "image": "products/GreenLeaf/greenleaf5.avif"
   },
   {
     "id": 156,
@@ -1401,7 +1401,7 @@
     "desc": "Деликатный шампунь с эфирным маслом лаванды для увлажнения сухих и окрашенных волос, лёгкого расчёсывания и сияния (400 мл).",
     "partnerPrice": 410,
     "retailPrice": 820,
-    "image": "/products/GreenLeaf/greenleaf4.avif"
+    "image": "products/GreenLeaf/greenleaf4.avif"
   },
   {
     "id": 157,
@@ -1410,7 +1410,7 @@
     "desc": "Шампунь с натуральным соком корня имбиря для стимуляции роста волос, укрепления корней и придания объёма (400 мл).",
     "partnerPrice": 410,
     "retailPrice": 820,
-    "image": "/products/GreenLeaf/greenleaf3.avif"
+    "image": "products/GreenLeaf/greenleaf3.avif"
   },
   {
     "id": 158,
@@ -1419,7 +1419,7 @@
     "desc": "Набор из 5 парфюмированных кремов для рук с цветочными и фруктовыми экстрактами в удобном дорожном формате для ежедневного питания и защиты кожи.",
     "partnerPrice": 450,
     "retailPrice": 900,
-    "image": "/products/GreenLeaf/greenleaf2.avif"
+    "image": "products/GreenLeaf/greenleaf2.avif"
   },
   {
     "id": 159,
@@ -1428,7 +1428,7 @@
     "desc": "Комплексный подарочный набор базовых уходовых средств Greenleaf в фирменной коробке для ежедневного увлажнения, питания и защиты кожи.",
     "partnerPrice": 1490,
     "retailPrice": 2980,
-    "image": "/products/GreenLeaf/greenleaf.avif"
+    "image": "products/GreenLeaf/greenleaf.avif"
   },
   {
     "id": 160,
@@ -1437,7 +1437,7 @@
     "desc": "Расслабляющий роликовый бальзам на основе 17 целебных трав (женьшень, шафран, имбирь, мята, центелла) и ионов серебра для снятия мышечного напряжения, спазмов, усталости в шее, спине, пояснице и суставах (55 мл).",
     "partnerPrice": 1087,
     "retailPrice": 2200,
-    "image": "/products/Carich/carich57.avif"
+    "image": "products/Carich/carich57.avif"
   },
   {
     "id": 161,
@@ -1446,7 +1446,7 @@
     "desc": "Эффективное средство с распылителем на основе ионизированной воды для быстрого удаления жира, нагара и стойких кухонных загрязнений с вытяжек, плит, духовок и посуды без резкого запаха.",
     "partnerPrice": 480,
     "retailPrice": 960,
-    "image": "/products/KARDLI/kardli8.jpg"
+    "image": "products/KARDLI/kardli8.jpg"
   },
   {
     "id": 162,
@@ -1455,7 +1455,7 @@
     "desc": "Набор из 6 спиральных мочалок из нержавеющей стали с удобной съёмной ручкой-держателем для бережной защиты рук при очистке кастрюль, сковород, решёток и плит от стойкого нагара (6 шт).",
     "partnerPrice": 260,
     "retailPrice": 520,
-    "image": "/products/KARDLI/kardli9.jpg"
+    "image": "products/KARDLI/kardli9.jpg"
   },
   {
     "id": 163,
@@ -1464,7 +1464,7 @@
     "desc": "Универсальные прозрачные пакеты из пищевого полиэтилена с эластичной резинкой для герметичного хранения тарелок, мисок, фруктов и овощей в холодильнике без заветривания и смешивания запахов (100 шт).",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/KARDLI/kardli10.jpg"
+    "image": "products/KARDLI/kardli10.jpg"
   },
   {
     "id": 164,
@@ -1473,7 +1473,7 @@
     "desc": "Детская очищающая пенка YIBEILE разработана специально для деликатного ухода за чувствительной кожей малыша. Воздушная мягкая пенка с аминокислотами и экстрактом календулы бережно очищает кожу от загрязнений, не нарушая её естественный защитный барьер (250 мл).",
     "partnerPrice": 429,
     "retailPrice": 858,
-    "image": "/products/YIBEILE/yibelle.avif"
+    "image": "products/YIBEILE/yibelle.avif"
   },
   {
     "id": 165,
@@ -1482,7 +1482,7 @@
     "desc": "Лёгкий солнцезащитный крем-лосьон для защиты нежной детской кожи от UVA/UVB-лучей без белых следов, липкости и раздражения (50 г).",
     "partnerPrice": 600,
     "retailPrice": 1200,
-    "image": "/products/YIBEILE/yibelle1.avif"
+    "image": "products/YIBEILE/yibelle1.avif"
   },
   {
     "id": 166,
@@ -1491,7 +1491,7 @@
     "desc": "Детская зубная паста с мягкой пенящейся текстурой и приятным апельсиновым вкусом, разработанная для ежедневного ухода за полостью рта детей старше 2 лет. Диоксид кремния мягко очищает поверхность зубов от налёта, а ксилит защищает от кариеса (80 г).",
     "partnerPrice": 153,
     "retailPrice": 306,
-    "image": "/products/YIBEILE/yibelle3.avif"
+    "image": "products/YIBEILE/yibelle3.avif"
   },
   {
     "id": 167,
@@ -1500,7 +1500,7 @@
     "desc": "Удобный увлажняющий бальзам в стике с натуральными растительными маслами для защиты нежных щёк и губ малыша от ветра, мороза и шелушения.",
     "partnerPrice": 340,
     "retailPrice": 680,
-    "image": "/products/YIBEILE/yibelle4.avif"
+    "image": "products/YIBEILE/yibelle4.avif"
   },
   {
     "id": 168,
@@ -1509,7 +1509,7 @@
     "desc": "Питательный шампунь с маточным молочком, имбирём, центеллой, жасмином и пионом для глубокого увлажнения, укрепления корней и здорового блеска волос (450 мл).",
     "partnerPrice": 634,
     "retailPrice": 1268,
-    "image": "/products/Moon Flore/moonfloor.jpg"
+    "image": "products/Moon Flore/moonfloor.jpg"
   },
   {
     "id": 169,
@@ -1518,7 +1518,7 @@
     "desc": "Мягкая формула на основе аминокислотных очищающих компонентов и растительных экстрактов деликатно очищает кожу и волосы ребёнка, не пересушивая и сохраняя естественный защитный барьер.",
     "partnerPrice": 428,
     "retailPrice": 856,
-    "image": "/products/YIBEILE/yibelle5.jpg"
+    "image": "products/YIBEILE/yibelle5.jpg"
   },
   {
     "id": 170,
@@ -1527,7 +1527,7 @@
     "desc": "Изысканный цветочный парфюм во флаконе с золотыми хлопьями и нотами золотого османтуса, ландыша и утренней росы для утончённого и стойкого шлейфа (50 мл).",
     "partnerPrice": 1375,
     "retailPrice": 2750,
-    "image": "/products/Moon Flore/moonfloor9.jpg"
+    "image": "products/Moon Flore/moonfloor9.jpg"
   },
   {
     "id": 171,
@@ -1536,7 +1536,7 @@
     "desc": "Тональный кушон со сменным блоком и экстрактом кордицепса для ровного бархатистого покрытия, маскировки несовершенств, питания и увлажнения кожи (12 г × 2).",
     "partnerPrice": 1319,
     "retailPrice": 2638,
-    "image": "/products/Moon Flore/moonfloor3.jpg"
+    "image": "products/Moon Flore/moonfloor3.jpg"
   },
   {
     "id": 172,
@@ -1545,7 +1545,7 @@
     "desc": "Концентрированная омолаживающая эссенция с экстрактом китайского кордицепса, корня женьшеня и пептидами для лифтинга, упругости и сияния кожи.",
     "partnerPrice": 1950,
     "retailPrice": 3900,
-    "image": "/products/Moon Flore/moonfloor4.jpg"
+    "image": "products/Moon Flore/moonfloor4.jpg"
   },
   {
     "id": 173,
@@ -1554,7 +1554,7 @@
     "desc": "Растительное туалетное мыло с экстрактом листьев полыни для мягкого антибактериального очищения, успокоения раздражённой кожи и ощущения свежести (100 г).",
     "partnerPrice": 220,
     "retailPrice": 440,
-    "image": "/products/GreenLeaf/greenleaf30.jpg"
+    "image": "products/GreenLeaf/greenleaf30.jpg"
   },
   {
     "id": 174,
@@ -1563,7 +1563,7 @@
     "desc": "Концентрированный бесфосфатный стиральный порошок с активными энзимами для глубокого удаления пятен, сохранения яркости тканей и свежего аромата (1,3 кг).",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/ILIFE/ilife24.jpg"
+    "image": "products/ILIFE/ilife24.jpg"
   },
   {
     "id": 175,
@@ -1572,7 +1572,7 @@
     "desc": "Деликатное очищающее мыло на растительной основе с экстрактами османтуса и женьшеня для мягкого ухода, питания и шелковистости кожи.",
     "partnerPrice": 360,
     "retailPrice": 720,
-    "image": "/products/Moon Flore/moonfloor5.jpg"
+    "image": "products/Moon Flore/moonfloor5.jpg"
   },
   {
     "id": 176,
@@ -1581,7 +1581,7 @@
     "desc": "Концентрированное средство на основе очищенной воды с ароматом грейпфрута для быстрого удаления жира даже в холодной воде и безопасного мытья овощей и фруктов (1 кг).",
     "partnerPrice": 274,
     "retailPrice": 548,
-    "image": "/products/ILIFE/ilife25.jpg"
+    "image": "products/ILIFE/ilife25.jpg"
   },
   {
     "id": 177,
@@ -1590,7 +1590,7 @@
     "desc": "Лёгкая себорегулирующая эмульсия для подростковой кожи, которая успокаивает воспаления, контролирует жирный блеск и поддерживает здоровый гидробаланс (100 мл).",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/YIBEILE/yibelle10.jpg"
+    "image": "products/YIBEILE/yibelle10.jpg"
   },
   {
     "id": 178,
@@ -1599,7 +1599,7 @@
     "desc": "Питательный шампунь с кордицепсом, горцем многоцветковым и имбирём для укрепления волосяных луковиц, снижения ломкости и придания густоты волосам (450 мл).",
     "partnerPrice": 634,
     "retailPrice": 1268,
-    "image": "/products/Moon Flore/moonfloor8.jpg"
+    "image": "products/Moon Flore/moonfloor8.jpg"
   },
   {
     "id": 179,
@@ -1608,7 +1608,7 @@
     "desc": "Концентрированная эссенция с растительными маслами и экстрактами восточных трав для питания корней, стимуляции роста и шелковистого блеска волос.",
     "partnerPrice": 890,
     "retailPrice": 1780,
-    "image": "/products/MoonFlore/moonfloor7.jpg"
+    "image": "products/MoonFlore/moonfloor7.jpg"
   },
   {
     "id": 180,
@@ -1617,7 +1617,7 @@
     "desc": "Ароматный шампунь с экстрактом цветков вишни, касторовым маслом, клюквой и корнем горца многоцветкового для увлажнения, укрепления и сияния волос (450 мл).",
     "partnerPrice": 843,
     "retailPrice": 1686,
-    "image": "/products/MoonFlore/moonfloor2.jpg"
+    "image": "products/MoonFlore/moonfloor2.jpg"
   },
   {
     "id": 181,
@@ -1626,7 +1626,7 @@
     "desc": "Питательный крем для рук с экстрактом цветков османтуса и маслом ши для глубокого смягчения сухой кожи и тонкого цветочного аромата.",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/GreenLeaf/greenleaf29.jpg"
+    "image": "products/GreenLeaf/greenleaf29.jpg"
   },
   {
     "id": 182,
@@ -1635,7 +1635,7 @@
     "desc": "Увлажняющий гель для век с металлическим массажным аппликатором для снятия отёчности, тёмных кругов и мелких мимических морщин вокруг глаз.",
     "partnerPrice": 490,
     "retailPrice": 980,
-    "image": "/products/GreenLeaf/greenleaf28.jpg"
+    "image": "products/GreenLeaf/greenleaf28.jpg"
   },
   {
     "id": 183,
@@ -1644,7 +1644,7 @@
     "desc": "Растворимые антибактериальные пластины для мытья всех видов напольных покрытий (1 лист на 3 л воды): легко удаляют стойкие пятна, быстро высыхают без разводов и оставляют свежий аромат (30 шт).",
     "partnerPrice": 282,
     "retailPrice": 563,
-    "image": "/products/ILIFE/ilife26.jpg"
+    "image": "products/ILIFE/ilife26.jpg"
   },
   {
     "id": 184,
@@ -1653,7 +1653,7 @@
     "desc": "Набор мягких впитывающих салфеток из плотной микрофибры для быстрой уборки без ворсинок и разводов на стекле, мебели и кухонных поверхностях (3 шт).",
     "partnerPrice": 240,
     "retailPrice": 480,
-    "image": "/products/ILIFE/ilife27.jpg"
+    "image": "products/ILIFE/ilife27.jpg"
   },
   {
     "id": 185,
@@ -1662,7 +1662,7 @@
     "desc": "Универсальное чистящее средство с распылителем на растительной основе для эффективного удаления жира и бытовых загрязнений на кухне и в доме (500 г).",
     "partnerPrice": 390,
     "retailPrice": 780,
-    "image": "/products/ILIFE/ilife28.jpg"
+    "image": "products/ILIFE/ilife28.jpg"
   },
   {
     "id": 186,
@@ -1671,7 +1671,7 @@
     "desc": "Густая чистящая паста для мощного и глубокого удаления стойкого нагара, жира и тёмного налёта с кастрюль, сковородок и плит без повреждения поверхности (380 г).",
     "partnerPrice": 325,
     "retailPrice": 649,
-    "image": "/products/ILIFE/ilife29.jpg"
+    "image": "products/ILIFE/ilife29.jpg"
   },
   {
     "id": 187,
@@ -1680,7 +1680,7 @@
     "desc": "Активный кислородный очиститель для выведения сложных пятен, возвращения белизны светлым тканям и гигиенической стирки без хлора.",
     "partnerPrice": 380,
     "retailPrice": 760,
-    "image": "/products/ILIFE/ilife30.jpg"
+    "image": "products/ILIFE/ilife30.jpg"
   },
   {
     "id": 188,
@@ -1689,7 +1689,7 @@
     "desc": "Деликатный гель для стирки пуховиков, мембранных курток и объёмных вещей: эффективно удаляет загрязнения без разводов и сохраняет пух воздушным (330 г).",
     "partnerPrice": 340,
     "retailPrice": 680,
-    "image": "/products/ILIFE/ilife31.jpg"
+    "image": "products/ILIFE/ilife31.jpg"
   },
   {
     "id": 189,
@@ -1698,7 +1698,7 @@
     "desc": "Мощный кухонный жироудалитель для быстрой очистки вытяжек, духовых шкафов, газовых и индукционных плит от застарелого жира.",
     "partnerPrice": 360,
     "retailPrice": 720,
-    "image": "/products/ILIFE/ilife32.jpg"
+    "image": "products/ILIFE/ilife32.jpg"
   },
   {
     "id": 190,
@@ -1707,7 +1707,7 @@
     "desc": "Детская зубная щётка с ультратонкой мягкой щетиной и удобной ручкой с героями для деликатного очищения молочных зубов и защиты чувствительных дёсен.",
     "partnerPrice": 149,
     "retailPrice": 297,
-    "image": "/products/YIBEILE/yibelle8.jpg"
+    "image": "products/YIBEILE/yibelle8.jpg"
   },
   {
     "id": 191,
@@ -1716,7 +1716,7 @@
     "desc": "Семейный набор из 6 зубных щёток с ультратонкими угольными щетинками для эффективного удаления зубного налёта и бережного массажа дёсен (6 шт).",
     "partnerPrice": 360,
     "retailPrice": 720,
-    "image": "/products/GreenLeaf/greenleaf27.jpg"
+    "image": "products/GreenLeaf/greenleaf27.jpg"
   },
   {
     "id": 192,
@@ -1725,7 +1725,7 @@
     "desc": "Нежное антибактериальное мыло-пенка с дозатором, экстрактом календулы и аминокислотами для бережного очищения и увлажнения детских ручек (250 мл).",
     "partnerPrice": 429,
     "retailPrice": 858,
-    "image": "/products/YIBEILE/yibelle6.jpg"
+    "image": "products/YIBEILE/yibelle6.jpg"
   },
   {
     "id": 193,
@@ -1734,7 +1734,7 @@
     "desc": "Освежающие леденцы-пастилки с экстрактами плодов мушмулы, жимолости и мяты для смягчения горла, свежего дыхания и комфорта при першении.",
     "partnerPrice": 290,
     "retailPrice": 580,
-    "image": "/products/Nilrich/nilrich24.jpg"
+    "image": "products/Nilrich/nilrich24.jpg"
   },
   {
     "id": 194,
@@ -1743,7 +1743,7 @@
     "desc": "Натуральные пастилки с экстрактом китайской мушмулы, груши и целебных трав для увлажнения слизистой горла и свежести дыхания.",
     "partnerPrice": 290,
     "retailPrice": 580,
-    "image": "/products/Nilrich/nilrich25.jpg"
+    "image": "products/Nilrich/nilrich25.jpg"
   },
   {
     "id": 195,
@@ -1752,7 +1752,7 @@
     "desc": "Паста разработана специально для деликатного ежедневного ухода за полостью рта ребёнка. Мягкие абразивы эффективно удаляют остатки пищи и налёт, не повреждая эмаль и чувствительные детские дёсны (80 г).",
     "partnerPrice": 273,
     "retailPrice": 546,
-    "image": "/products/YIBEILE/yibelle7.jpg"
+    "image": "products/YIBEILE/yibelle7.jpg"
   },
   {
     "id": 196,
@@ -1761,7 +1761,7 @@
     "desc": "Деликатный уход для ежедневной защиты и комфорта чувствительной детской кожи. Лёгкая тающая текстура с маслом ши, гиалуроновой кислотой и ромашкой помогает сохранить кожу увлажнённой, гладкой и защищённой в течение дня (50 г).",
     "partnerPrice": 307,
     "retailPrice": 614,
-    "image": "/products/YIBEILE/yibelle9.jpg"
+    "image": "products/YIBEILE/yibelle9.jpg"
   },
   {
     "id": 197,
@@ -1770,7 +1770,7 @@
     "desc": "Мягкие безворсовые диски из 100% натурального хлопка в удобном мешочке на завязках для снятия макияжа, нанесения тоника и ежедневного ухода за кожей (300 шт).",
     "partnerPrice": 253,
     "retailPrice": 506,
-    "image": "/products/GreenLeaf/greenleaf26.jpg"
+    "image": "products/GreenLeaf/greenleaf26.jpg"
   },
   {
     "id": 198,
@@ -1779,6 +1779,6 @@
     "desc": "Мягкие одноразовые полотенца-салфетки из 100% высококачественного натурального хлопка Синьцзяна для деликатного сухого и влажного ухода за чувствительной кожей лица.",
     "partnerPrice": 295,
     "retailPrice": 590,
-    "image": "/products/MoonFlore/moonfloor2.jpg"
+    "image": "products/MoonFlore/moonfloor2.jpg"
   }
 ]
