@@ -34,7 +34,7 @@ button {
     border: none;
 }
 
-/* ---------- HEADER ---------- */
+/* header */
 header {
     position: sticky;
     top: 0;
@@ -120,7 +120,7 @@ header {
     transform: translateY(-1px);
 }
 
-/* ---------- HERO ---------- */
+/* hero */
 .hero {
     max-width: 1200px;
     margin: 0 auto;
@@ -169,7 +169,7 @@ header {
     gap: 8px;
 }
 
-/* ---------- SECTIONS ---------- */
+/* sections */
 section {
     max-width: 1200px;
     margin: 0 auto;
@@ -190,7 +190,7 @@ section {
     color: var(--gray);
 }
 
-/* ---------- ABOUT ---------- */
+/* about */
 .about-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -225,7 +225,7 @@ section {
     font-size: 0.9rem;
 }
 
-/* ---------- BRANDS ---------- */
+/* brands */
 .brands-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -279,7 +279,7 @@ section {
     text-decoration: underline;
 }
 
-/* ---------- PRODUCTS ---------- */
+/* products */
 .products {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
@@ -431,7 +431,7 @@ section {
     background: var(--green-dark);
 }
 
-/* ---------- CART MODAL ---------- */
+/* cart modal */
 .cart-overlay {
     position: fixed;
     inset: 0;
@@ -594,7 +594,7 @@ section {
     background: #f5f5f5;
 }
 
-/* ---------- FOOTER ---------- */
+/* footer */
 footer {
     background: #ffffff;
     border-top: 1px solid var(--border);
@@ -623,14 +623,12 @@ footer .logo {
     text-decoration: underline;
 }
 
-/* ---------- RESPONSIVE ---------- */
 @media (max-width: 860px) {
     .hero {
         grid-template-columns: 1fr;
         padding-top: 32px;
     }
 
-    /* Отключаем картинку на главном экране на телефонах и планшетах */
     .hero img,
     .hero-visual,
     .hero-img {
@@ -657,7 +655,6 @@ footer .logo {
     .product-card {
         padding: 10px;
         min-width: 0;
-        /* Не даёт карточке растягивать сетку шире экрана */
     }
 
     .product-img {
