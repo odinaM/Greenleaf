@@ -4,8 +4,8 @@
     "brand": "Nilrich",
     "name": "Мультивитаминные таблетки группы B (Aland)",
     "desc": "Комплекс витаминов B1, B2, B6, B12 и фолиевой кислоты для поддержки нервной системы, энергии и обмена веществ (90 шт).",
-    "partnerPrice": 413,
-    "retailPrice": 826,
+    "partnerPrice": 470,
+    "retailPrice": 940,
     "image": "products/Nilrich/nilrich.avif"
   },
   {
@@ -13,8 +13,8 @@
     "brand": "Nilrich",
     "name": "Таблетированные конфеты с маслом расторопши",
     "desc": "Комплекс с маслом семян расторопши, экстрактом артишока и пробиотиками для защиты печени и комфортного пищеварения (60 шт).",
-    "partnerPrice": 1705,
-    "retailPrice": 3410,
+    "partnerPrice": 566,
+    "retailPrice": 1132,
     "image": "products/Nilrich/nilrich2.avif"
   },
   {
@@ -22,8 +22,8 @@
     "brand": "Nilrich",
     "name": "Коллагеновый напиток с красным апельсином и витамином C",
     "desc": "Напиток с пептидами рыбного коллагена и витамином С для упругости, увлажнения и сияния кожи (500 мл).",
-    "partnerPrice": 483,
-    "retailPrice": 966,
+    "partnerPrice": 566,
+    "retailPrice": 1132,
     "image": "products/Nilrich/nilrich3.avif"
   },
   {
@@ -40,8 +40,8 @@
     "brand": "Nilrich",
     "name": "Полипептидный напиток «Сакура и коллаген»",
     "desc": "Функциональный напиток в бутылочках с трипептидами коллагена и гиалуроновой кислотой для молодости кожи (10 шт × 50 мл).",
-    "partnerPrice": 1760,
-    "retailPrice": 3520,
+    "partnerPrice": 1876,
+    "retailPrice": 3752,
     "image": "products/Nilrich/nilrich5.avif"
   },
   {
@@ -58,8 +58,8 @@
     "brand": "Nilrich",
     "name": "Желатиновые капсулы YITONG для работы кишечника",
     "desc": "Растительный комплекс с алоэ, семенами кассии и ядрами персика для мягкого очищения и комфорта ЖКТ (60 капсул).",
-    "partnerPrice": 1078,
-    "retailPrice": 2156,
+    "partnerPrice": 1186,
+    "retailPrice": 2372,
     "image": "products/Nilrich/nilrich7.avif"
   },
   {
@@ -76,8 +76,8 @@
     "brand": "Nilrich",
     "name": "Чай улун из листьев лотоса",
     "desc": "Ароматный травяной чай с листьями лотоса, семенами кассии и хризантемой для ощущения лёгкости и контроля веса (30 пакетиков).",
-    "partnerPrice": 494,
-    "retailPrice": 988,
+    "partnerPrice": 519,
+    "retailPrice": 1498,
     "image": "products/Nilrich/nilrich9.avif"
   },
   {
@@ -85,8 +85,8 @@
     "brand": "Nilrich",
     "name": "Чай для похудения из кукурузных рылец",
     "desc": "Натуральный фиточай с кукурузными рыльцами, гречихой и корнем лопуха для выведения лишней жидкости и поддержки обмена веществ (30 пакетиков).",
-    "partnerPrice": 506,
-    "retailPrice": 1012,
+    "partnerPrice": 908,
+    "retailPrice": 1816,
     "image": "products/Nilrich/nilrich10.png"
   },
   {
@@ -112,8 +112,8 @@
     "brand": "Nilrich",
     "name": "Гелевые капсулы с маслом антарктического криля",
     "desc": "Источник Омега-3 (EPA и DHA), фосфолипидов и астаксантина для здоровья сердца, сосудов, мозга и суставов (72 капсулы).",
-    "partnerPrice": 2189,
-    "retailPrice": 4378,
+    "partnerPrice": 2408,
+    "retailPrice": 4816,
     "image": "products/Nilrich/nilrich13.avif"
   },
   {
@@ -121,8 +121,8 @@
     "brand": "Nilrich",
     "name": "Сухой напиток с коллагеновым пептидом и хелатным кальцием",
     "desc": "Порошковый комплекс в саше с костным коллагеном и легкоусвояемым кальцием для укрепления костей, зубов и суставов (150 г).",
-    "partnerPrice": 1100,
-    "retailPrice": 2200,
+    "partnerPrice": 1340,
+    "retailPrice": 2680,
     "image": "products/Nilrich/nilrich14.png"
   },
   {
@@ -130,8 +130,8 @@
     "brand": "Nilrich",
     "name": "Конфеты из белой фасоли (Shouxizi)",
     "desc": "Жевательные таблетки с экстрактом белой фасоли и L-арабинозой для блокировки усвоения лишних углеводов и контроля аппетита (60 шт).",
-    "partnerPrice": 1485,
-    "retailPrice": 2970,
+    "partnerPrice": 1634,
+    "retailPrice": 3268,
     "image": "products/Nilrich/nilrich15.png"
   },
   {
@@ -139,8 +139,8 @@
     "brand": "Nilrich",
     "name": "Мягкие капсулы с коэнзимом Q10 и витамином E",
     "desc": "Антиоксидантный комплекс для поддержки сердечной мышцы, сосудов, клеточной энергии и снижения утомляемости (60 капсул).",
-    "partnerPrice": 1045,
-    "retailPrice": 2090,
+    "partnerPrice": 1208,
+    "retailPrice": 2416,
     "image": "products/Nilrich/nilrich16.png"
   },
   {
@@ -148,8 +148,8 @@
     "brand": "Nilrich",
     "name": "Питательный напиток с кальцием, магнием и цинком",
     "desc": "Жидкий минеральный комплекс в стиках для укрепления костной ткани, иммунитета и восполнения энергии (300 мл).",
-    "partnerPrice": 1098,
-    "retailPrice": 2196,
+    "partnerPrice": 1150,
+    "retailPrice": 2300,
     "image": "products/Nilrich/nilrich17.avif"
   },
   {
@@ -832,8 +832,8 @@
     "brand": "Nilrich",
     "name": "Пробиотические пузырьковые пастилки со вкусом клюквы",
     "desc": "Шипучие прессованные конфеты с пробиотиками и экстрактом клюквы для свежести дыхания, нормализации микрофлоры полости рта и поддержки пищеварения (15 г, 30 шт × 0,5 г).",
-    "partnerPrice": 317,
-    "retailPrice": 634,
+    "partnerPrice": 349,
+    "retailPrice": 698,
     "image": "products/Nilrich/nilrich19.jpg"
   },
   {
@@ -859,8 +859,8 @@
     "brand": "Nilrich",
     "name": "Премиальный жасминовый чай в пакетиках (Premium Jasmine Tea)",
     "desc": "Натуральный чай с нежным ароматом цветущего жасмина, богатый антиоксидантами для укрепления иммунитета, снятия стресса и свежести дыхания (60 г, 20 пакетиков × 3 г).",
-    "partnerPrice": 505,
-    "retailPrice": 1010,
+    "partnerPrice": 556,
+    "retailPrice": 1112,
     "image": "products/Nilrich/nilrich20.jpg"
   },
   {
@@ -868,8 +868,8 @@
     "brand": "Nilrich",
     "name": "Капсулы с маслом чёрного тмина (Black Cumin Seed Oil)",
     "desc": "Натуральное масло семян чёрного тмина холодного отжима в мягких желатиновых капсулах для укрепления иммунитета, поддержки здоровья сердца и сосудов, комфортного пищеварения и улучшения состояния кожи и волос (42 г).",
-    "partnerPrice": 1650,
-    "retailPrice": 3300,
+    "partnerPrice": 1815,
+    "retailPrice": 3630,
     "image": "products/Nilrich/nilrich23.jpg"
   },
   {
